@@ -14,7 +14,7 @@ The scripts are written for Debian 13 and Ubuntu 22.04/24.04, run as root, and s
 | `/opt/receipts/bin/cloudflared` | cloudflared from its GitHub release, SHA-256 checked |
 | `/opt/receipts/data` | the SQLite database, the only place the app can write to |
 | `/etc/receipts.env` | the settings, root only (mode 600) |
-| `receipts.service` | the app on `127.0.0.1:18080`; at most 400 MB of memory and 60% of a CPU |
+| `receipts.service` | the app on `127.0.0.1:18080`; at most 600 MB of memory and 60% of a CPU |
 | `receipts-tunnel.service` | the quick tunnel to it; at most 150 MB and 60% of a CPU, and no access to the code, the home or the data |
 
 Both services run sandboxed: no new privileges, no capabilities, the whole file system read-only (`ProtectSystem=strict`), `/home` and `/root` hidden, a private `/tmp` and `/dev`.

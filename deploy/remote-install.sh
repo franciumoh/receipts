@@ -139,7 +139,7 @@ Receipts install plan for $os_name, $(uname -m):
   copy the code from $SRC to $APP (no .git, .env, data)
   as $SERVICE_USER: Python 3.12 and the locked packages into $USER_HOME/venv (uv sync --frozen)
   settings: $([ -n "$env_src" ] && echo "$env_src -> $ENV_FILE, mode 600, keys: $env_keys" || echo "keep $ENV_FILE")
-  receipts.service: the bot, the mini app and its API on 127.0.0.1:$port, at most 400 MB and 60% of a CPU
+  receipts.service: the bot, the mini app and its API on 127.0.0.1:$port, at most 600 MB and 60% of a CPU
   receipts-tunnel.service: a Cloudflare quick tunnel to 127.0.0.1:$port, at most 150 MB and 60% of a CPU
   both enabled at boot; nothing else on this server is changed
 EOF
@@ -238,7 +238,7 @@ Environment=PYTHONPATH=$APP PYTHONDONTWRITEBYTECODE=1
 ExecStart=$USER_HOME/venv/bin/python -m receipts --host 127.0.0.1 --port $port
 Restart=on-failure
 RestartSec=5
-MemoryMax=400M
+MemoryMax=600M
 CPUQuota=60%
 ReadWritePaths=$DATA
 $HARDENING
