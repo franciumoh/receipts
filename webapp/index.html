@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>Receipts</title>
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/app.css">
+<script>
+  /* Telegram's own script is loaded only inside Telegram (it passes tgWebApp… in the address).
+     Opened as a plain page, the app runs on sample data and asks the network for nothing. */
+  if (/tgWebApp/.test(location.hash)) document.write('<script src="https://telegram.org/js/telegram-web-app.js?65"><\/script>');
+</script>
+</head>
+<body>
+<main id="app"></main>
+<noscript>Receipts needs JavaScript.</noscript>
+<script>
+  /* Set by the server when it serves this page. */
+  window.RECEIPTS_BOT = "TipReceiptsBot";
+  window.RECEIPTS_API = "/api";
+</script>
+<script src="js/sample-data.js"></script>
+<script src="js/fmt.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/tg.js"></script>
+<script src="js/screens.js"></script>
+<script src="js/api.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+ "jsonrpc": "2.0",
+ "result": {
+  "context": {
+   "apiVersion": "4.5.0",
+   "slot": 531847759
+  },
+  "value": {
+   "blockhash": "HdbG3Tt3zPkaK4vQt1g83xumxphByoyxZqEkcMAafNyw",
+   "lastValidBlockHeight": 518874156
+  }
+ },
+ "id": 1
+}

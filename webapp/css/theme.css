@@ -1,0 +1,67 @@
+/*
+  Receipts: colours and type. The only place where colours and fonts are defined.
+
+  Neutral colours come from the Telegram theme (the --tg-theme-* variables that
+  Telegram sets on <html>). The fallbacks are Telegram's default light theme, so
+  the page looks right in a plain browser too.
+
+  Telegram has no "gain" and "loss" colours, so those four are ours, one set per
+  colour scheme. js/tg.js sets data-scheme="light|dark" on <html> from
+  Telegram.WebApp.colorScheme.
+*/
+
+@font-face {
+  font-family: "Geist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/geist-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Geist Mono";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/geist-mono-latin.woff2") format("woff2");
+}
+
+:root {
+  --font: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, "Roboto Mono", Consolas, monospace;
+
+  /* from Telegram */
+  --page: var(--tg-theme-bg-color, #ffffff);
+  --band: var(--tg-theme-secondary-bg-color, #efeff4);
+  --paper: var(--tg-theme-section-bg-color, var(--tg-theme-bg-color, #ffffff));
+  --text: var(--tg-theme-text-color, #000000);
+  --hint: var(--tg-theme-hint-color, #8e8e93);
+  --sub: var(--tg-theme-subtitle-text-color, var(--tg-theme-hint-color, #8e8e93));
+  --head: var(--tg-theme-section-header-text-color, #6d6d72);
+  --link: var(--tg-theme-link-color, #007aff);
+  --accent: var(--tg-theme-button-color, #007aff);
+  --on-accent: var(--tg-theme-button-text-color, #ffffff);
+  --line: var(--tg-theme-section-separator-color, #c8c7cc);
+
+  /* ours, light scheme */
+  --gain: #12813a;
+  --loss: #cf2f1d;
+  --warn: #9a5b00;
+  --fill: rgba(118, 118, 128, 0.12);       /* quiet fills: avatars, chips, skeletons */
+  --fill-strong: rgba(118, 118, 128, 0.24);
+  --gain-fill: rgba(18, 129, 58, 0.12);
+  --loss-fill: rgba(207, 47, 29, 0.10);
+  --warn-fill: rgba(154, 91, 0, 0.12);
+  --scrim: rgba(0, 0, 0, 0.4);
+}
+
+html[data-scheme="dark"] {
+  --gain: #3fcf76;
+  --loss: #ff6a5c;
+  --warn: #f1b13f;
+  --fill: rgba(140, 140, 150, 0.18);
+  --fill-strong: rgba(140, 140, 150, 0.34);
+  --gain-fill: rgba(63, 207, 118, 0.16);
+  --loss-fill: rgba(255, 106, 92, 0.16);
+  --warn-fill: rgba(241, 177, 63, 0.16);
+  --scrim: rgba(0, 0, 0, 0.6);
+}

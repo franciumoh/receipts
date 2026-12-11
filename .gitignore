@@ -1,0 +1,30 @@
+# secrets
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+id.json
+*-keypair.json
+devnet-seal.json
+
+# the database, logs and caches
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.log
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+node_modules/
+
+# the deploy archive
+*.tar.gz
+
+# headless Chrome profiles of local checks
+.chrome-tmp/
+
+.DS_Store

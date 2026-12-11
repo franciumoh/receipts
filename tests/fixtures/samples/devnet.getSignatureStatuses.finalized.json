@@ -1,0 +1,21 @@
+{
+ "jsonrpc": "2.0",
+ "result": {
+  "context": {
+   "apiVersion": "4.5.0",
+   "slot": 531848109
+  },
+  "value": [
+   {
+    "confirmationStatus": "finalized",
+    "confirmations": null,
+    "err": null,
+    "slot": 531847766,
+    "status": {
+     "Ok": null
+    }
+   }
+  ]
+ },
+ "id": 1
+}

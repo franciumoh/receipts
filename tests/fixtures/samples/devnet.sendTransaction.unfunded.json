@@ -1,0 +1,24 @@
+{
+ "jsonrpc": "2.0",
+ "error": {
+  "code": -32002,
+  "message": "Transaction simulation failed: This account may not be used to pay transaction fees",
+  "data": {
+   "accounts": null,
+   "err": "InvalidAccountForFee",
+   "fee": null,
+   "innerInstructions": null,
+   "loadedAccountsDataSize": 0,
+   "loadedAddresses": null,
+   "logs": [],
+   "postBalances": null,
+   "postTokenBalances": null,
+   "preBalances": null,
+   "preTokenBalances": null,
+   "replacementBlockhash": null,
+   "returnData": null,
+   "unitsConsumed": 0
+  }
+ },
+ "id": 1
+}

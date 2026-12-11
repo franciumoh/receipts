@@ -1,0 +1,177 @@
+{
+ "_comment": "The prototype's sample tips. People and channel names are made up; tokens and times are real. Answers in raw/ were captured from the public GeckoTerminal API (same shape as Coingecko's onchain endpoints) and Solana mainnet RPC on 11 Dec 2026. as_of is the capture time of the token answers. Times are UTC.",
+ "as_of": 1796972997,
+ "sources": [
+  {
+   "id": "s_gems",
+   "kind": "channel",
+   "title": "Early Gems Club",
+   "username": "earlygemsclub"
+  },
+  {
+   "id": "s_max",
+   "kind": "user",
+   "title": "Max"
+  },
+  {
+   "id": "s_leo",
+   "kind": "hidden_user",
+   "title": "Uncle Leo"
+  },
+  {
+   "id": "s_dina",
+   "kind": "user",
+   "title": "Dina"
+  },
+  {
+   "id": "s_self",
+   "kind": "self",
+   "title": "My own picks"
+  }
+ ],
+ "tips": [
+  {
+   "source": "s_gems",
+   "token": "Jellykit",
+   "at": "2026-12-02T13:30:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_gems",
+   "token": "FUNNY",
+   "at": "2026-12-04T09:00:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_gems",
+   "token": "NETs",
+   "at": "2026-12-10T14:40:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_gems",
+   "token": "AOF",
+   "at": "2026-12-09T21:00:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_gems",
+   "token": "QNTS",
+   "at": "2026-12-09T21:30:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_gems",
+   "token": "SHRINCS",
+   "at": "2026-12-10T07:15:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_gems",
+   "token": "NUPU",
+   "at": "2026-12-10T09:35:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_gems",
+   "token": "TWO",
+   "at": "2026-12-10T11:00:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_gems",
+   "token": "FIGHT",
+   "at": "2026-12-10T13:20:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_max",
+   "token": "CoT",
+   "at": "2026-11-24T09:00:00Z",
+   "via": "guest"
+  },
+  {
+   "source": "s_max",
+   "token": "JIMMY",
+   "at": "2026-11-25T09:00:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_max",
+   "token": "DEXDATA",
+   "at": "2026-11-28T03:00:00Z",
+   "via": "guest"
+  },
+  {
+   "source": "s_max",
+   "token": "OPCAT",
+   "at": "2026-12-05T16:00:00Z",
+   "via": "guest"
+  },
+  {
+   "source": "s_max",
+   "token": "XMAS",
+   "at": "2026-12-06T10:00:00Z",
+   "via": "guest"
+  },
+  {
+   "source": "s_leo",
+   "token": "HOGE",
+   "at": "2026-11-19T14:00:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_leo",
+   "token": "Rings",
+   "at": "2026-11-23T12:00:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_leo",
+   "token": "USELESS",
+   "at": "2026-11-25T20:00:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_leo",
+   "token": "CLAUDIA",
+   "at": "2026-11-30T14:20:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_dina",
+   "token": "BONK",
+   "at": "2026-11-20T19:10:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_dina",
+   "token": "WIF",
+   "at": "2026-11-28T16:00:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_dina",
+   "token": "STONK",
+   "at": "2026-12-01T09:30:00Z",
+   "via": "forward"
+  },
+  {
+   "source": "s_self",
+   "token": "WOJAK",
+   "at": "2026-12-05T11:00:00Z",
+   "via": "paste"
+  },
+  {
+   "source": "s_self",
+   "token": "ETCHY",
+   "at": "2026-12-08T17:45:00Z",
+   "via": "paste"
+  }
+ ],
+ "fresh": {
+  "token": "NEURABRAIN",
+  "source": "s_self",
+  "via": "paste"
+ }
+}
