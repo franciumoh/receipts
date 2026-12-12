@@ -249,11 +249,12 @@ def chat_old(r: dict, source: str | None, symbol: str, price_then: float, price_
 
 
 def chat_fresh(symbol: str, source: str | None, price_now: float, facts: dict, sell: dict, as_of: int, earlier: dict,
-               record: list[str] = ()) -> str:
+               record: list[str] = (), tracking: bool = True) -> str:
     """A tip younger than ten minutes, answered in a chat; earlier is the source's record before it.
-    record: track_record(), shown before the facts about the token in place of the record line."""
+    record: track_record(), shown before the facts about the token in place of the record line.
+    tracking=False: a token looked up in inline mode, where nothing is filed."""
     head = f"<b>{esc(symbol)}</b>" + (f" · tip from <b>{name(source)}</b>, just now" if source else "")
-    lines = [head, f"Price now {fmt.price(price_now)}. Tracking starts now."]
+    lines = [head, f"Price now {fmt.price(price_now)}." + (" Tracking starts now." if tracking else "")]
     if source and record:
         lines += [""] + list(record)
     lines += ["", "Before you decide:", *before_you_decide(facts, sell, as_of)]
@@ -267,6 +268,32 @@ GUEST_WORKING = "Working on the receipt. Open it in a moment."
 GUEST_ASK_AGAIN = "Working on the receipt. Ask me again in a minute and I'll show it."
 GUEST_NOT_A_REPLY = "Reply to the message with the tip and mention me, or put the token's address right after my name."
 GUEST_NO_TOKEN = "I don't see a Solana token in that message. A tip needs the token's address or a link to its page."
+
+
+# Not in the bot texts from design: inline mode, `@bot <address>` typed in any chat. Nothing is filed until
+# someone taps "Track it in Receipts" and opens the bot.
+INLINE_HINT_TITLE = "Paste a Solana token address"
+INLINE_HINT = "I'll show its price now and whether it can be sold today."
+INLINE_DOWN_TITLE = "Couldn't get the data"
+INLINE_DOWN = "The price data isn't answering right now. Try again in a minute."
+INLINE_TRACK = "Track it in Receipts"
+INLINE_OPEN = "Open Receipts"
+INLINE_NOT_TOKEN_TITLE = {"wallet": "That's a wallet address", "no_pool": "Not traded yet", "not_found": "No token at that address"}
+INLINE_NOT_TOKEN = {"wallet": WALLET_NOT_TOKEN, "no_pool": NOT_TRADED, "not_found": GUEST_NO_TOKEN}
+
+
+def inline_hint_message(bot: str) -> str:
+    return f"Type <code>@{esc(bot)}</code> and paste a Solana token's address to see its price now and whether it can be sold today."
+
+
+def inline_title(token_name: str, symbol: str, price_now: float) -> str:
+    return f"{cut(token_name)} ({cut(symbol, 16)}) · {fmt.price(price_now)}"
+
+
+def inline_description(facts: dict, sell: dict, as_of: int) -> str:
+    """The verdict on selling today, then the first two lines of before_you_decide(): the token's age and who holds it."""
+    known = "; ".join(line.removeprefix("· ") for line in before_you_decide(facts, sell, as_of)[:2])
+    return SELL_LINE[sell_word(sell)] + "\n" + known[:1].upper() + known[1:]
 
 
 def greeting(bot: str) -> str:

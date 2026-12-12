@@ -15,6 +15,7 @@ TODO: live demo link (the mini app) and demo video link go here.
 1. Forward the bot an old post that names a Solana token: its address, or a link to it on pump.fun, DEX Screener, GeckoTerminal, Birdeye, Jupiter or Solscan. The receipt counts from the time of the original post, not from when you forwarded it.
 2. Forward a few more tips from the same channel. From the third one on, each receipt adds a line like "Your other 8 tips from Early Gems Club: 1 in profit, $100 on each → $38.68 on average". `/receipts` adds everything up; the mini app shows every channel and person you listen to.
 3. In a group, make the bot an admin: it answers the tips posted there, and `/board` shows who tips there and how it went.
+4. In any chat, type `@TipReceiptsBot` and paste a token's address: a card with its price now and whether it can be sold today, sent into the chat with a "Track it in Receipts" link that opens the bot and starts tracking it.
 
 Pasting an address works too; that receipt starts at today's price and tracks from now. A record covers the tips you saved, not everything a channel ever posted.
 
@@ -89,6 +90,7 @@ make test
 ```
 
 - `make run ENV_FILE=path/to/.env` reads the settings from another file. Until `PUBLIC_URL` is set, the bot sends receipts as text without buttons; once it is, set the same address as the bot's Main Mini App in BotFather.
+- Inline mode (`@bot <address>` in any chat) needs `/setinline` for the bot in BotFather; until then Telegram doesn't send the bot inline queries.
 - `node tests/e2e/run.mjs` checks the mini app end to end: the real server on 127.0.0.1 with live market data, every screen in headless Chrome with a temporary profile. Needs Node 22+ and Google Chrome.
 - A server: `deploy/` installs it on Debian 13 or Ubuntu 22.04/24.04 under its own user and two sandboxed systemd services, behind a Cloudflare quick tunnel, without changing anything else on the server. See `deploy/README.md`.
 - Layout of the code and the smaller design decisions: `docs/details.md`.

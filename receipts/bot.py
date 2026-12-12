@@ -1,5 +1,6 @@
 """The Telegram side. Private chat: /start, /receipts, /privacy, /forget, forwarded tips and pasted addresses.
-Other chats: guest answers to `@bot` in chats the bot isn't in, and groups the bot was added to."""
+Other chats: guest answers to `@bot` in chats the bot isn't in, inline answers to `@bot <address>` typed in any chat,
+and groups the bot was added to."""
 import asyncio
 import logging
 from dataclasses import dataclass
@@ -9,24 +10,30 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.exceptions import TelegramAPIError
 from aiogram.filters import JOIN_TRANSITION, ChatMemberUpdatedFilter, Command, CommandObject, CommandStart
 from aiogram.types import (BotCommand, BotCommandScopeAllGroupChats, BotCommandScopeAllPrivateChats, CallbackQuery,
-                           ChatMemberUpdated, ErrorEvent, InlineKeyboardButton, InlineKeyboardMarkup, InlineQueryResultArticle,
-                           InputTextMessageContent, LinkPreviewOptions, Message, ReplyParameters, WebAppInfo)
+                           ChatMemberUpdated, ErrorEvent, InlineKeyboardButton, InlineKeyboardMarkup, InlineQuery,
+                           InlineQueryResultArticle, InlineQueryResultsButton, InputTextMessageContent, LinkPreviewOptions,
+                           Message, ReplyParameters, WebAppInfo)
 
 from . import texts
 from .db import new_id, now, user_ledger
-from .formulas import STAKE_USD
+from .formulas import STAKE_USD, sell_block
+from .market import DataUnavailable
 from .pipeline import Filed, Tip
 from .tokens import MAX_TOKENS, find_tokens, message_texts
 from .views import RECEIPT_AGE
 
 log = logging.getLogger(__name__)
 
-ALLOWED_UPDATES = ["message", "guest_message", "callback_query", "my_chat_member"]
+ALLOWED_UPDATES = ["message", "guest_message", "inline_query", "callback_query", "my_chat_member"]
 ORIGIN_KIND = {"user": "user", "hidden_user": "hidden_user", "channel": "channel", "chat": "chat"}
 GUEST_WAIT = 4.0               # s; a guest query is answered once, so the answer doesn't wait longer for the receipt
 GROUP_QUIET = 20               # s; at most one answer per group this often, the other tips are filed silently
 GROUP_TOKEN_ONCE = 24 * 3600   # a token named again in a group within a day stays with whoever named it first
 GROUPS = {"group", "supergroup"}
+INLINE_WAIT = 2.5              # s; an inline answer goes out by then, the lookup finishes into the cache for the next keystroke
+INLINE_KEEP = 45               # s; one lookup of a token serves every inline query about it this long
+INLINE_CACHE_TIME = 30         # s; how long Telegram may serve the same answer again: prices move
+TRACK_PREFIX = "t_"            # /start t_<address>: "Track it in Receipts" under an inline answer
 
 def make_bot(token: str, session=None) -> Bot:
     return Bot(token, session=session, default=DefaultBotProperties(parse_mode="HTML", link_preview_is_disabled=True))
@@ -56,6 +63,7 @@ def private_chat() -> Router:
 def other_chats() -> Router:
     r = Router(name="chats")
     r.guest_message.register(on_guest)
+    r.inline_query.register(on_inline)
     r.my_chat_member.register(on_added, F.chat.type.in_(GROUPS), ChatMemberUpdatedFilter(member_status_changed=JOIN_TRANSITION))
     r.message.filter(F.chat.type.in_(GROUPS))
     r.message.register(on_board, Command("board"))
@@ -252,6 +260,11 @@ async def tell(ctx, bot: Bot, r: dict, filed: Filed) -> None:
 
 async def on_start(message: Message, command: CommandObject, ctx) -> None:
     await ctx.store.touch_user(message.from_user.id, message.from_user.first_name)
+    if (command.args or "").startswith(TRACK_PREFIX):
+        found = find_tokens(command.args.removeprefix(TRACK_PREFIX))
+        if found.tokens:
+            await file_tips(message, ctx, found.first[:1])
+            return
     first = [app_button(ctx, "Open that receipt", command.args)] if (command.args or "").startswith("r_") else []
     await message.answer(texts.start(),
                          reply_markup=keyboard(first, [app_button(ctx, "See a live example", "example")],
@@ -300,10 +313,16 @@ async def on_tip(message: Message, ctx) -> None:
     if not found.tokens:
         await message.answer(texts.OTHER_NETWORK if found.other_network else texts.NO_TOKEN)
         return
-    origin = origin_of(message)
     if len(found.tokens) > MAX_TOKENS:
         await message.answer(texts.many(len(found.tokens)))
-    for address in found.first:
+    await file_tips(message, ctx, found.first)
+
+
+async def file_tips(message: Message, ctx, addresses: list[str]) -> None:
+    """A receipt for each address, from the message's author and time, answered in the private chat."""
+    user = message.from_user
+    origin = origin_of(message)
+    for address in addresses:
         tip = Tip(user_ledger(user.id), origin.kind, origin.key, origin.title, origin.tipped_at, origin.via, user.id, origin.username)
         filed = await ctx.pipeline.file(tip, address)
         text, markup = await render(ctx, filed)
@@ -351,6 +370,90 @@ def finished_late(ctx, task: asyncio.Task) -> None:
     ctx.background.discard(task)
     if not task.cancelled() and task.exception():
         log.error("a guest receipt failed after the answer went out", exc_info=task.exception())
+
+
+# ---------- inline mode: `@bot <address>` typed in any chat (registered in other_chats) ----------
+
+@dataclass
+class InlineCard:
+    title: str
+    description: str
+    text: str
+    address: str | None = None     # set for a token: the "Track it in Receipts" link carries it
+    thumbnail: str | None = None
+
+
+async def inline_card(ctx, address: str) -> InlineCard:
+    """What a pasted address is, with the same facts a pasted address gets in the private chat. Nothing is filed."""
+    res = await ctx.market.resolve(address)
+    if res.kind != "token":
+        return InlineCard(texts.INLINE_NOT_TOKEN_TITLE[res.kind], texts.INLINE_NOT_TOKEN[res.kind], texts.INLINE_NOT_TOKEN[res.kind])
+    q = res.quote
+    card, facts = await ctx.market.facts(res.address, q)
+    sell, price, as_of = sell_block(q), float(q["price_usd"]), now()
+    return InlineCard(texts.inline_title(q["name"], q["symbol"], price), texts.inline_description(facts, sell, as_of),
+                      texts.chat_fresh(q["symbol"], None, price, facts, sell, as_of, {}, tracking=False),
+                      res.address, None if card["nsfw"] else card["image"])
+
+
+def inline_lookup(ctx, address: str) -> asyncio.Task:
+    """One lookup per token for INLINE_KEEP seconds, shared by every query about it, finished or still running."""
+    t = now()
+    hit = ctx.inline_cache.get(address)
+    if hit and hit[0] > t and not (hit[1].done() and (hit[1].cancelled() or hit[1].exception())):
+        return hit[1]
+    if len(ctx.inline_cache) > 500:
+        ctx.inline_cache = {a: h for a, h in ctx.inline_cache.items() if h[0] > t}
+    task = asyncio.create_task(inline_card(ctx, address))
+    task.add_done_callback(lambda done: inline_failed(address, done))
+    ctx.inline_cache[address] = (t + INLINE_KEEP, task)
+    return task
+
+
+def inline_failed(address: str, task: asyncio.Task) -> None:
+    if task.cancelled() or not task.exception():
+        return
+    if isinstance(task.exception(), DataUnavailable):
+        log.warning("inline lookup of %s: market data unavailable: %s", address, task.exception())
+    else:
+        log.error("inline lookup of %s failed", address, exc_info=task.exception())
+
+
+def inline_result(result_id: str, title: str, description: str, text: str, markup=None, thumbnail=None) -> InlineQueryResultArticle:
+    return InlineQueryResultArticle(
+        id=result_id, title=title, description=description, thumbnail_url=thumbnail, reply_markup=markup,
+        input_message_content=InputTextMessageContent(message_text=text, parse_mode="HTML",
+                                                      link_preview_options=LinkPreviewOptions(is_disabled=True)))
+
+
+def track_link(ctx, address: str) -> InlineKeyboardMarkup:
+    """A plain url button: web_app buttons work only in the private chat with the bot. The base58 address fits
+    the start parameter (A-Z, a-z, 0-9, _ and -, up to 64 characters)."""
+    return keyboard([InlineKeyboardButton(text=texts.INLINE_TRACK, url=f"https://t.me/{ctx.bot_username}?start={TRACK_PREFIX}{address}")])
+
+
+async def on_inline(query: InlineQuery, ctx) -> None:
+    """`@bot <address>` in any chat: one card with the token's price and whether it can be sold today. The message
+    it sends ends with a link that opens the bot and starts tracking the token, as a pasted address would."""
+    found = find_tokens(query.query)
+    if not found.tokens:
+        hint = inline_result("hint", texts.INLINE_HINT_TITLE, texts.OTHER_NETWORK if found.other_network else texts.INLINE_HINT,
+                             texts.inline_hint_message(ctx.bot_username))
+        await query.answer([hint], cache_time=INLINE_CACHE_TIME,
+                           button=InlineQueryResultsButton(text=texts.INLINE_OPEN, start_parameter="inline"))
+        return
+    address = found.tokens[0]
+    try:
+        card = await asyncio.wait_for(asyncio.shield(inline_lookup(ctx, address)), INLINE_WAIT)
+    except Exception as e:      # logged by inline_failed(); a timeout leaves the lookup running into the cache
+        if isinstance(e, TimeoutError):
+            log.warning("inline lookup of %s took longer than %ss, answered without it", address, INLINE_WAIT)
+        down = inline_result(address, texts.INLINE_DOWN_TITLE, texts.INLINE_DOWN, texts.INLINE_DOWN, track_link(ctx, address))
+        await query.answer([down], cache_time=0)
+        return
+    markup = track_link(ctx, card.address) if card.address else None
+    await query.answer([inline_result(card.address or address, card.title, card.description, card.text, markup, card.thumbnail)],
+                       cache_time=INLINE_CACHE_TIME)
 
 
 async def on_added(event: ChatMemberUpdated, bot: Bot, ctx) -> None:

@@ -47,6 +47,7 @@ class Ctx:
     bot_username: str = DEFAULT_BOT
     group_replies: dict[int, int] = field(default_factory=dict)    # chat id -> when the bot last answered there
     background: set = field(default_factory=set)                   # guest receipts still being made after the answer
+    inline_cache: dict = field(default_factory=dict)               # token -> (until, lookup task), for inline answers
 
     def chain(self, cluster: str) -> SolanaRpc:
         """The node for a cluster that seals go to. Seals on devnet always go to the public devnet node."""
