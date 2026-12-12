@@ -18,6 +18,7 @@ FRESH_TIP = 600               # a tip younger than ten minutes is priced at toda
 NO_HISTORY_AFTER = 180 * 86400  # candles older than six months need the Analyst plan
 STALE_LIMIT = 2 * 3600        # beyond this age a price is not shown when it can't be refreshed
 OTHER_POOLS = 5               # other pools tried, most money first, when the main one hadn't traded by the tip
+FIRST_TRADE_WITHIN = 1000     # minutes after the tip searched for the first trade: as many candles as one call returns
 TTL_INFO = 3600
 TTL_CHAIN = 600
 
@@ -101,35 +102,43 @@ class Market:
         return plan == "pro" or now() - tipped_at <= NO_HISTORY_AFTER
 
     async def price_then(self, address: str, quote: dict, tipped_at: int, paste: bool, plan: str) -> PriceThen | None:
-        """None when nobody traded the token around the tip. Call history_reaches first."""
+        """The price just before the tip: the close of the last full minute before the minute the tip was posted in.
+        The candle of the tip's own minute can hold trades made after the tip, so it never counts; a pool that was
+        quiet then gives its last earlier trade. A token nobody had traded before that minute is counted from its
+        first trade, at the open of the first minute with trades, which can be the tip's own minute.
+        None when there is no trade within FIRST_TRADE_WITHIN minutes. Call history_reaches first."""
         t = now()
         if paste or t - tipped_at < FRESH_TIP:
             return PriceThen(F.price_string(quote["price_usd"]), t, "now", quote["pool"])
+        minute = tipped_at - tipped_at % 60
         try:
-            c = await self._candle_at(quote["pool"], address, tipped_at)
+            c = await self._closed_before(quote["pool"], address, minute)
             if c:
                 return PriceThen(F.price_string(c[4]), int(c[0]), "minute_candle", quote["pool"])
-            # The largest pool didn't trade then. Try the others, the ones with most money first.
+            # The largest pool didn't trade before the tip. Try the others, the ones with most money first.
             pools = await self.cg.token_pools(address)
             others = sorted((p for p in pools.get("data") or [] if p["attributes"]["address"] != quote["pool"]),
                             key=lambda p: -float(p["attributes"].get("reserve_in_usd") or 0))
             for p in others[:OTHER_POOLS]:
-                c = await self._candle_at(p["attributes"]["address"], address, tipped_at)
+                c = await self._closed_before(p["attributes"]["address"], address, minute)
                 if c:
                     return PriceThen(F.price_string(c[4]), int(c[0]), "minute_candle", p["attributes"]["address"])
-            # Nobody had traded it yet: count from its first trade after the tip.
-            window = await self._candles(quote["pool"], address, "minute", 1, 1000, before=tipped_at + 1000 * 60)
-            after = [c for c in window if c[0] >= tipped_at]
+            # Nobody had traded it before the tip: count from its first trade.
+            window = await self._candles(quote["pool"], address, "minute", 1, FIRST_TRADE_WITHIN,
+                                         before=minute + FIRST_TRADE_WITHIN * 60 - 1)
+            after = [c for c in window if c[0] >= minute]
             if after:
                 c = min(after)
-                return PriceThen(F.price_string(c[4]), int(c[0]), "first_trade", quote["pool"])
+                return PriceThen(F.price_string(c[1]), int(c[0]), "first_trade", quote["pool"])
             return None
         except ApiError as e:
             raise DataUnavailable(str(e)) from e
 
-    async def _candle_at(self, pool: str, token: str, at: int) -> list | None:
-        got = await self._candles(pool, token, "minute", 1, 1, before=at)
-        return got[0] if got else None
+    async def _closed_before(self, pool: str, token: str, minute: int) -> list | None:
+        """The pool's last one-minute candle that closed before `minute` began. before_timestamp also returns the
+        candle containing the timestamp, hence the second before the minute, and the check on what came back."""
+        got = await self._candles(pool, token, "minute", 1, 1, before=minute - 1)
+        return got[0] if got and got[0][0] < minute else None
 
     async def _candles(self, pool, token, timeframe, aggregate, limit, before=None) -> list:
         try:

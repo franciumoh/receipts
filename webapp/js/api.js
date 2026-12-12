@@ -45,13 +45,15 @@
   const BASE58 = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
   function fail(code, input) { const e = new Error(code); e.code = code; e.input = input; return e; }
 
+  /* Wallet results and seals aren't live, so the sample shows them only on the demo screens made for them. */
   const Sample = {
     wallet: false,
+    seals: false,
     async ledger(scope) {
       await wait(350);
       const S = window.SAMPLE;
       const L = clone(S.ledgers[scope || "me"] || S.ledgers.me);
-      if (!this.wallet) { L.wallet = null; }
+      if (!this.wallet) { L.wallet = null; L.wallet_available = false; }
       return L;
     },
     async source(id) {
@@ -68,6 +70,7 @@
       if (!r) throw fail("not_found");
       const out = clone(r);
       if (!this.wallet) out.wallet = null;
+      if (!this.seals) out.seal = { state: "off" };
       return out;
     },
     async addTip(text) {

@@ -33,7 +33,7 @@ def test_receipt_matches_prototype(no, tip):
     want = SAMPLE["receipts"]["r_" + sym.lower()]
     b = build(sym)
     t = F.iso_ts(tip["at"])
-    candle = raw(f"then.{sym}")["data"]["attributes"]["ohlcv_list"][0]
+    candle = max(c for c in raw(f"then.{sym}")["data"]["attributes"]["ohlcv_list"] if c[0] < t - t % 60)   # the last full minute before the tip's
     price_then = candle[4]
     st = F.stake(price_then, b["price_now"], b["sell"], "minute_candle", t, AS_OF)
     ch = F.chart(raw(f"since.{sym}")["data"]["attributes"]["ohlcv_list"], t, price_then, b["price_now"], AS_OF)

@@ -71,7 +71,7 @@ async def test_guest_answer_to_an_old_tip(chat, ctx):
     lines = body(answer).splitlines()
     assert lines[0] == "<b>JIMMY</b> · tip from <b>Max</b>, 16 days ago"
     assert lines[2].startswith("Price then $") and " → now $" in lines[2]
-    assert lines[4:6] == ["<b>$100 then → $9.12 now</b> (−91%)", "Easy to sell today."]
+    assert lines[4:6] == ["<b>$100 then → $8.76 now</b> (−91%)", "Easy to sell today."]
     assert lines[-1] == CG and "checked in this chat" not in body(answer)        # the score line starts at the second tip
     assert answer.result.title == "Receipt" and answer.result.input_message_content.parse_mode == "HTML"
     assert answer.result.input_message_content.link_preview_options.is_disabled
@@ -90,6 +90,14 @@ async def test_second_tip_of_a_person_shows_their_record_in_this_chat(chat, ctx)
     score = await ctx.views.score(src["id"])
     assert score["tips"] == 2
     assert f"Max's tips checked in this chat: 2 · $200 → {texts.fmt.usd(score['value_usd'])}" in body(answer).splitlines()
+
+
+async def test_third_tip_of_a_person_shows_their_other_tips_in_this_chat(chat, ctx):
+    for sym in ("JIMMY", "CoT"):
+        await ask(chat, guest(MENTION, reply_to=message(MAX, MINT[sym], at=at_of(sym))))
+    [answer] = await ask(chat, guest(MENTION, reply_to=message(MAX, MINT["DEXDATA"], at=at_of("DEXDATA"))))
+    assert "Max's other 2 tips in this chat: 1 in profit, $100 on each → $71.50 on average." in body(answer).splitlines()
+    assert "checked in this chat" not in body(answer)
 
 
 async def test_guest_answer_to_a_fresh_tip(chat, ctx):

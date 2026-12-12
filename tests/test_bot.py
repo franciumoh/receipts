@@ -48,13 +48,13 @@ async def test_forwarded_tip_gives_the_receipt_from_the_bot_texts(chat, ctx):
         "<b>Receipt No. 23</b> · tip from <b>Early Gems Club</b>",
         "NETs, posted 16 hours ago",
         "",
-        "Price then $0.00014",
+        "Price then $0.000125 (a minute before the post)",   # the last full minute before the tip's own
         "Price now $0.00000124",   # fmt.js writes three meaningful digits; the bot texts example rounds it
         "",
         "<b>$100 then → $0.00 now</b> (−99%)",
         "It can't be sold: almost no money is left in its pool.",
         "",
-        "Early Gems Club so far: 9 tips, $900 → $310.",
+        "Your other 8 tips from Early Gems Club: 1 in profit, $100 on each → $38.68 on average.",
         "",
         CG,
     ])]
@@ -68,7 +68,7 @@ async def test_first_tip_of_a_source(chat):
     jimmy = next(t for t in TIPS["tips"] if t["token"] == "JIMMY")
     out = await chat.send(f"{MINT['JIMMY']}", forward_origin=origin("s_max", ts(jimmy["at"])))
     assert out[0].splitlines()[:2] == ["<b>Receipt No. 1</b> · tip from <b>Max</b>", "JIMMY, posted 16 days ago"]
-    assert "<b>$100 then → $9.12 now</b> (−91%)" in out[0]
+    assert "<b>$100 then → $8.76 now</b> (−91%)" in out[0]
     assert "Easy to sell today." in out[0]
     assert "First tip from Max on file." in out[0]
     assert len(chat.session.sent()[-1].reply_markup.inline_keyboard) == 1
@@ -156,6 +156,14 @@ async def test_tip_before_the_first_trade(chat, ctx):
     assert (r["basis"], r["then_at"]) == ("first_trade", 1795597200)
 
 
+async def test_tip_in_the_minute_trading_began(chat, ctx):
+    ctx.fake.launched_at[POOL["JIMMY"]] = 1795597080
+    out = await chat.send(MINT["JIMMY"], forward_origin=origin("s_max", 1795597130))
+    assert out[0].splitlines()[1] == "JIMMY, posted 16 days ago, as trading in it began. Counted from its first trade."
+    r = (await ctx.store.receipts_of_ledger(user_ledger(USER["id"])))[0]
+    assert (r["basis"], r["then_at"], r["price_then"]) == ("first_trade", 1795597080, repr(0.0014001931360623494))
+
+
 async def test_tip_older_than_six_months_without_analyst(chat, ctx):
     out = await chat.send(MINT["JIMMY"], forward_origin=origin("s_max", AS_OF - 200 * 86400))
     assert out == [texts.TOO_OLD]
@@ -174,7 +182,7 @@ async def test_data_down_keeps_the_tip_and_sends_the_receipt_later(chat, ctx, cl
     ctx.fake.down = False
     await retry_kept_tips(ctx)
     later = chat.session.texts()[-1]
-    assert later.startswith("<b>Receipt No. 1</b> · tip from <b>Max</b>") and "$9.12" in later
+    assert later.startswith("<b>Receipt No. 1</b> · tip from <b>Max</b>") and "$8.76" in later
 
 
 async def test_data_down_for_fifteen_minutes(chat, ctx, clock):
@@ -206,15 +214,43 @@ async def test_without_the_mini_app_the_receipt_comes_as_text_alone(chat, ctx):
     jimmy = next(t for t in TIPS["tips"] if t["token"] == "JIMMY")
     out = await chat.send(MINT["JIMMY"], forward_origin=origin("s_max", ts(jimmy["at"])))
     assert out[0].startswith("<b>Receipt No. 1</b> · tip from <b>Max</b>") and out[0].endswith(CG)
-    assert "<b>$100 then → $9.12 now</b> (−91%)" in out[0]
+    assert "<b>$100 then → $8.76 now</b> (−91%)" in out[0]
     assert chat.session.sent()[-1].reply_markup is None
+
+
+MAX_TIPS = {t["token"]: ts(t["at"]) for t in TIPS["tips"] if t["source"] == "s_max"}
+
+
+async def test_the_sources_other_tips_come_with_the_receipt(chat):
+    outs = [(await chat.send(MINT[sym], forward_origin=origin("s_max", MAX_TIPS[sym])))[0] for sym in ("JIMMY", "CoT", "DEXDATA", "XMAS")]
+    assert "First tip from Max on file." in outs[0]
+    assert "Max so far: 2 tips" in outs[1] and "Your other" not in outs[1]
+    assert "Your other 2 tips from Max: 1 in profit, $100 on each → $71.50 on average." in outs[2].splitlines()
+    assert "Your other 3 tips from Max: 1 in profit, $100 on each → $73.38 on average." in outs[3].splitlines()
+    assert "so far" not in outs[3]
+
+
+async def test_fresh_tip_shows_the_sources_other_tips_before_the_facts(chat):
+    for sym in ("JIMMY", "CoT"):
+        await chat.send(MINT[sym], forward_origin=origin("s_max", MAX_TIPS[sym]))
+    lines = (await chat.send(MINT["WOJAK"], forward_origin=origin("s_max", AS_OF - 120)))[0].splitlines()
+    assert lines[2:lines.index("Before you decide:")] == ["", "Your other 2 tips from Max: 1 in profit, $100 on each → $71.50 on average.", ""]
+
+
+async def test_picks_still_tracking_from_today_make_no_record(chat, clock):
+    for sym in ("JIMMY", "CoT", "WOJAK"):
+        out = await chat.send(MINT[sym])
+    assert "Your other" not in out[0]
+    clock["t"] += 3601
+    out = await chat.send(MINT["BONK"])
+    assert "Your other 3 picks: none in profit, $100 on each → $" in out[0]
 
 
 async def test_receipts_privacy_forget(chat, ctx):
     assert (await chat.command("/receipts")) == [texts.start()]
     await forward_all(chat, ctx)
     out = await chat.command("/receipts")
-    assert out == ["Your receipts: 23 tips from 5 people and channels.\n$100 on each would be $1,762 today, out of $2,300."]
+    assert out == ["Your receipts: 23 tips from 5 people and channels.\n$100 on each would be $1,773 today, out of $2,300."]
     assert (await chat.command("/privacy")) == [texts.privacy("TipReceiptsBot")]
     assert (await chat.command("/forget")) == ["Delete all 23 of your receipts and your wallet address? Receipts in group chats stay, they belong to the chat."]
     ask = chat.session.sent()[-1]
@@ -241,3 +277,12 @@ async def test_other_messages_are_not_stored(chat, ctx):
     await chat.send("hello there, how does this work?")
     assert await ctx.store.all("SELECT * FROM receipts") == []
     assert await ctx.store.all("SELECT * FROM sources") == []
+
+
+def test_a_token_nobody_traded_for_a_day_is_not_said_to_have_no_money():
+    quiet = {"state": "none", "other_side_usd": 512.4, "quotes": [{"sell_usd": 100, "get_usd": 83.6}]}
+    empty = {"state": "none", "other_side_usd": 3.1, "quotes": [{"sell_usd": 100, "get_usd": 3.0}]}
+    assert texts.SELL_LINE[texts.sell_word(quiet)] == "Nobody has traded it in 24 hours, so it counts as unsellable for now."
+    assert texts.SELL_LINE[texts.sell_word(empty)] == "It can't be sold: almost no money is left in its pool."
+    lines = texts.before_you_decide({"first_seen_at": AS_OF - 3 * 86400}, quiet, AS_OF)
+    assert "· nobody has traded it in the last 24 hours" in lines and "· it can't really be sold today" not in lines

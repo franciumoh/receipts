@@ -45,8 +45,8 @@
       case "sheet-add": await open(L); A.openSheet("add"); break;
       case "sheet-add-error": await open(L); A.openSheet("add", { value: "0x6982508145454Ce325dDbE47a25d4ec3d2311933", error: "That's an address from another network. Receipts works with Solana tokens." }); break;
       case "sheet-wallet": await open(L); A.openSheet("wallet"); break;
-      case "sheet-seal": await open(rec(D.lost), [L]); A.openSheet("seal"); break;
-      case "sheet-seal-ok": await open(rec(D.lost), [L]); A.openSheet("seal", { verify: "ok" }); break;
+      case "sheet-seal": window.Api.seals = true; await open(rec(D.lost), [L]); A.openSheet("seal"); break;
+      case "sheet-seal-ok": window.Api.seals = true; await open(rec(D.lost), [L]); A.openSheet("seal", { verify: "ok" }); break;
       case "sheet-how": await open(L); A.openSheet("how"); break;
       case "sheet-scopes": await open(L); A.openSheet("scopes"); break;
       case "error": await open({ name: "state", state: "error" }, [L]); break;

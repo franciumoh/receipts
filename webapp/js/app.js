@@ -3,7 +3,7 @@
   Screens are in screens.js, data in api.js, Telegram in tg.js.
 */
 (function () {
-  const S = window.Screens, Api = window.Api, Tg = window.Tg;
+  const S = window.Screens, Api = window.Api, Tg = window.Tg, F = window.Fmt;
   const app = document.getElementById("app");
   const qs = new URLSearchParams(location.search);
   const stack = [];           /* visited routes, for the back button */
@@ -222,6 +222,12 @@
   }
 
   Tg.start();
+  /* Outside Telegram the page runs on sample data: every screen says so. */
+  if (Api.isSample) {
+    const at = window.SAMPLE.ledgers.me.as_of;
+    app.insertAdjacentHTML("beforebegin", `<div class="sample-note">Sample data: real prices captured on ${F.day(at)} ${new Date(at * 1000).getFullYear()}, `
+      + `made-up channels and people. Live receipts: <a href="https://t.me/${encodeURIComponent(window.RECEIPTS_BOT)}">@${F.esc(window.RECEIPTS_BOT)}</a> in Telegram.</div>`);
+  }
   window.App = { go, back, openSheet, show, stack, firstRoute, setSheetState(st) { if (sheet) { sheet.state = st; drawSheet(); } } };
   if (window.Demo && window.Demo.wants()) window.Demo.run();
   else { const r = firstRoute(); r.slice(0, -1).forEach((x) => stack.push(x)); go(r[r.length - 1]); }

@@ -133,6 +133,7 @@ svg { display: block; }
 .kvs { padding: 8px 0; }
 .kv { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 5px 16px; font-size: 15px; }
 .kv .k { color: var(--sub); }
+.kv-note { padding: 2px 16px 0; font-size: 12px; line-height: 1.4; color: var(--hint); }
 .kv .v { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 15px; font-weight: 500; text-align: right; }
 .outcome { padding: 14px 16px 6px; }
 .outcome .l { font-size: 13px; color: var(--hint); }
@@ -242,3 +243,5 @@ html.in-telegram .tg-main, html.in-telegram .tg-back { display: none; }
   .verdict .a .now, .outcome .now { font-size: 30px; }
   .row { column-gap: 10px; }
 }
+.sample-note { padding: 8px 16px; font-size: 12px; line-height: 1.4; text-align: center; color: var(--hint); background: var(--band); }
+.sample-note a { color: var(--link); }

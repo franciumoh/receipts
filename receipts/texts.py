@@ -39,7 +39,15 @@ SELL_LINE = {
     "discount": "Can be sold today, at a small loss.",
     "hard": "Hard to sell: very little money is left in its pool.",
     "none": "It can't be sold: almost no money is left in its pool.",
+    # Not in the bot texts from design: "none" because nobody traded it, while money is still in the pool.
+    "quiet": "Nobody has traded it in 24 hours, so it counts as unsellable for now.",
 }
+
+
+def sell_word(sell: dict) -> str:
+    """The key into SELL_LINE: a token that can't be sold either has almost no money left in its pool
+    or has had no trades in 24 hours."""
+    return "quiet" if sell["state"] == "none" and sell["other_side_usd"] >= 10 else sell["state"]
 
 
 def so_far(source: str, score: dict) -> str:
@@ -49,23 +57,56 @@ def so_far(source: str, score: dict) -> str:
             f"{fmt.usd(score['staked_usd'])} → {fmt.usd(score['value_usd'])}.")
 
 
+# Not in the bot texts from design: the source's other tips with every receipt, and how close to the tip its price is.
+
+def track_record(source: str, kind: str, others: dict, chat: bool) -> list[str]:
+    """The source's other tips on file that have an outcome already, shown when there are two or more:
+    how many, how many are worth more than the $100 put in, and what $100 on each is worth on average."""
+    n = others["tips"]
+    if n < 2:
+        return []
+    if chat:
+        head = f"{name(source)}'s other {fmt.count(n)} tips in this chat"
+    elif kind == "self":
+        head = f"Your other {fmt.count(n)} picks"
+    else:
+        head = f"Your other {fmt.count(n)} tips from {name(source)}"
+    up = "none" if others["up"] == 0 else fmt.count(others["up"])
+    return [f"{head}: {up} in profit, {STAKE} on each → {fmt.usd(others['average_usd'])} on average."]
+
+
+def then_note(r: dict) -> str:
+    """How close to the tip its price is. Receipts filed before the price came from the minute before the tip's
+    own one carry the price of the tip's minute."""
+    if r["basis"] != "minute_candle":
+        return ""
+    minute = r["tipped_at"] - r["tipped_at"] % 60
+    if r["then_at"] >= minute:
+        return " (in the minute of the post)"
+    if r["then_at"] == minute - 60:
+        return " (a minute before the post)"
+    return f" (last trade {fmt.span(r['tipped_at'] - r['then_at'])} before the post)"
+
+
 def forwarded(r: dict, source: str, symbol: str, price_then: float, price_now: float, stake: dict, change_pct: float,
-              sell_state: str, score: dict, now: int) -> str:
-    """A receipt for a tip with a past price: forwarded, or kept and finished later."""
+              sell_state: str, score: dict, now: int, record: list[str] = ()) -> str:
+    """A receipt for a tip with a past price: forwarded, or kept and finished later. record: track_record()."""
     second = f"{esc(symbol)}, posted {fmt.ago(r['tipped_at'], now)}"
-    if r["basis"] == "first_trade":
+    if r["basis"] == "first_trade" and r["then_at"] <= r["tipped_at"]:
+        second += ", as trading in it began. Counted from its first trade."
+    elif r["basis"] == "first_trade":
         second += f", before anyone had traded it. Counted from the first trade, {fmt.span(r['then_at'] - r['tipped_at'])} later."
     return "\n".join([
         f"<b>Receipt No. {r['no']}</b> · tip from <b>{name(source)}</b>",
         second,
         "",
-        f"Price then {fmt.price(price_then)}",
+        f"Price then {fmt.price(price_then)}{then_note(r)}",
         f"Price now {fmt.price(price_now)}",
         "",
         f"<b>{STAKE} then → {fmt.usd(stake['value_usd'])} now</b> ({fmt.pct(change_pct)})",
         SELL_LINE[sell_state],
         "",
-        so_far(source, score),
+        *(record or [so_far(source, score)]),
         "",
         CG,
     ])
@@ -83,7 +124,9 @@ def before_you_decide(facts: dict, sell: dict, as_of: int) -> list[str]:
         if facts.get("top10_pct") is not None:
             held += f", the 10 biggest hold {fmt.js_round(facts['top10_pct'])}%"
         lines.append("· " + held)
-    if sell["state"] == "none":
+    if sell_word(sell) == "quiet":
+        lines.append("· nobody has traded it in the last 24 hours")
+    elif sell["state"] == "none":
         lines.append("· it can't really be sold today")
     else:
         lines.append(f"· selling $100 of it today would return about {fmt.usd(sell['quotes'][0]['get_usd'])}")
@@ -103,11 +146,13 @@ def _js_number(x: float) -> str:
     return str(int(x)) if float(x).is_integer() else repr(float(x))
 
 
-def fresh(r: dict, symbol: str, price_now: float, facts: dict, sell: dict, as_of: int) -> str:
-    """A receipt that starts at today's price: a pasted address, or a tip younger than ten minutes."""
+def fresh(r: dict, symbol: str, price_now: float, facts: dict, sell: dict, as_of: int, record: list[str] = ()) -> str:
+    """A receipt that starts at today's price: a pasted address, or a tip younger than ten minutes.
+    record: track_record(), the source's other tips, right before the facts about the token."""
     return "\n".join([
         f"<b>Receipt No. {r['no']}</b> · {esc(symbol)}",
         f"Price now {fmt.price(price_now)}. Tracking starts now.",
+        *([""] + list(record) if record else []),
         "",
         "Before you decide:",
         *before_you_decide(facts, sell, as_of),
@@ -185,25 +230,34 @@ def in_chat(source: str, score: dict, earlier: bool) -> list[str]:
 
 
 def chat_old(r: dict, source: str | None, symbol: str, price_then: float, price_now: float, stake: dict, change_pct: float,
-             sell_state: str, score: dict, as_of: int) -> str:
-    """A tip with a past price, answered in a chat. source is None when the author of the tip is unknown."""
+             sell_state: str, score: dict, as_of: int, record: list[str] = ()) -> str:
+    """A tip with a past price, answered in a chat. source is None when the author of the tip is unknown.
+    record: track_record(), which takes the place of the source's line when it has something to say."""
     head = f"<b>{esc(symbol)}</b>" + (f" · tip from <b>{name(source)}</b>, {fmt.ago(r['tipped_at'], as_of)}" if source else "")
     lines = [head]
-    if r["basis"] == "first_trade":
+    if r["basis"] == "first_trade" and r["then_at"] <= r["tipped_at"]:
+        lines.append("Posted as trading in it began. Counted from its first trade.")
+    elif r["basis"] == "first_trade":
         lines.append(f"Posted before anyone had traded it. Counted from the first trade, {fmt.span(r['then_at'] - r['tipped_at'])} later.")
-    lines += ["", f"Price then {fmt.price(price_then)} → now {fmt.price(price_now)}", "",
+    lines += ["", f"Price then {fmt.price(price_then)}{then_note(r)} → now {fmt.price(price_now)}", "",
               f"<b>{STAKE} then → {fmt.usd(stake['value_usd'])} now</b> ({fmt.pct(change_pct)})", SELL_LINE[sell_state]]
-    if source and score["tips"] >= 2:
+    if source and record:
+        lines += [""] + list(record)
+    elif source and score["tips"] >= 2:
         lines += in_chat(source, score, earlier=False)
     return "\n".join(lines + ["", CG])
 
 
-def chat_fresh(symbol: str, source: str | None, price_now: float, facts: dict, sell: dict, as_of: int, earlier: dict) -> str:
-    """A tip younger than ten minutes, answered in a chat; earlier is the source's record before it."""
+def chat_fresh(symbol: str, source: str | None, price_now: float, facts: dict, sell: dict, as_of: int, earlier: dict,
+               record: list[str] = ()) -> str:
+    """A tip younger than ten minutes, answered in a chat; earlier is the source's record before it.
+    record: track_record(), shown before the facts about the token in place of the record line."""
     head = f"<b>{esc(symbol)}</b>" + (f" · tip from <b>{name(source)}</b>, just now" if source else "")
-    lines = [head, f"Price now {fmt.price(price_now)}. Tracking starts now.", "", "Before you decide:",
-             *before_you_decide(facts, sell, as_of)]
-    if source:
+    lines = [head, f"Price now {fmt.price(price_now)}. Tracking starts now."]
+    if source and record:
+        lines += [""] + list(record)
+    lines += ["", "Before you decide:", *before_you_decide(facts, sell, as_of)]
+    if source and not record:
         lines += in_chat(source, earlier, earlier=True)
     return "\n".join(lines + ["", CG])
 

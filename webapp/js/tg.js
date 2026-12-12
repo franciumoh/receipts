@@ -12,11 +12,12 @@
   const qs = new URLSearchParams(location.search);
   const root = document.documentElement;
 
-  /* Telegram's default themes, used only outside Telegram. Inside, Telegram sets these variables itself. */
+  /* Telegram's default themes, used only outside Telegram. Inside, Telegram sets these variables itself.
+     The light hint grey is darker than Telegram's #8e8e93 so small text reads at a 5:1 contrast on white. */
   const DEMO_THEMES = {
     light: {
       "bg-color": "#ffffff", "secondary-bg-color": "#efeff4", "section-bg-color": "#ffffff",
-      "text-color": "#000000", "hint-color": "#8e8e93", "subtitle-text-color": "#8e8e93",
+      "text-color": "#000000", "hint-color": "#6d6d72", "subtitle-text-color": "#6d6d72",
       "section-header-text-color": "#6d6d72", "link-color": "#007aff", "button-color": "#007aff",
       "button-text-color": "#ffffff", "section-separator-color": "#c8c7cc", "bottom-bar-bg-color": "#ffffff",
     },

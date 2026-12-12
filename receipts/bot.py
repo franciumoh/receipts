@@ -196,13 +196,14 @@ async def receipt_message(ctx, r: dict, src: dict) -> tuple[str, InlineKeyboardM
     q = row["quote"]
     as_of = now()
     open_it = [app_button(ctx, "Open receipt", r["id"])]
+    history = texts.track_record(src["title"], src["kind"], await ctx.views.others(src["id"], r["id"]), chat=False)
     if r["basis"] == "now":
         _card, facts = await ctx.market.facts(r["token"], q)
-        return texts.fresh(r, q["symbol"], float(q["price_usd"]), facts, row["sell"], as_of), keyboard(open_it)
+        return texts.fresh(r, q["symbol"], float(q["price_usd"]), facts, row["sell"], as_of, history), keyboard(open_it)
     score = await ctx.views.score(src["id"])
     record = [app_button(ctx, f"{texts.cut(src['title'])}'s record", src["id"])] if score["tips"] >= 2 else []
     text = texts.forwarded(r, src["title"], q["symbol"], float(r["price_then"]), float(q["price_usd"]), row["stake"],
-                           row["change_pct"], row["sell"]["state"], score, as_of)
+                           row["change_pct"], texts.sell_word(row["sell"]), score, as_of, history)
     return text, keyboard(open_it, record)
 
 
@@ -219,14 +220,15 @@ async def chat_answer(ctx, filed: Filed, named: bool) -> tuple[str, InlineKeyboa
     q = row["quote"]
     source = src["title"] if named else None
     score = await ctx.views.score(src["id"])
+    history = texts.track_record(src["title"], src["kind"], await ctx.views.others(src["id"], r["id"]), chat=True)
     if r["basis"] == "now":
         _card, facts = await ctx.market.facts(r["token"], q)
         earlier = {"tips": score["tips"] - 1, "staked_usd": score["staked_usd"] - STAKE_USD,
                    "value_usd": round(score["value_usd"] - row["stake"]["value_usd"], 2)}
-        text = texts.chat_fresh(q["symbol"], source, float(q["price_usd"]), facts, row["sell"], now(), earlier)
+        text = texts.chat_fresh(q["symbol"], source, float(q["price_usd"]), facts, row["sell"], now(), earlier, history)
     else:
         text = texts.chat_old(r, source, q["symbol"], float(r["price_then"]), float(q["price_usd"]), row["stake"],
-                              row["change_pct"], row["sell"]["state"], score, now())
+                              row["change_pct"], texts.sell_word(row["sell"]), score, now(), history)
     return text, keyboard([link_button(ctx, "Open receipt", r["id"])])
 
 

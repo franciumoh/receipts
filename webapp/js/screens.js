@@ -136,6 +136,7 @@
     discount: ["warn", "Yes, at a small loss", "The pot of money behind it is small, so your own sale pushes the price down."],
     hard: ["warn", "Only at a heavy loss", "There is very little money behind it. Selling even $100 drops the price sharply."],
     none: ["bad", "No, not really", "Almost no money is left on the other side of the trade."],
+    quiet: ["bad", "Not right now", "Nobody has traded it in the last 24 hours. Until someone does, it counts as $0."],
   };
   const VIA = { forward: "forwarded by you", guest: "checked in chat", group: "caught in the group", paste: "added by you", auto: "top of Coingecko's trending list at that hour" };
 
@@ -165,19 +166,34 @@
     return out.join("");
   }
 
+  /* How close to the tip its price is: the close of the last full minute before the tip's own minute.
+     Receipts filed before that rule carry the price of the tip's minute. */
+  function thenNote(R) {
+    if (R.then.basis !== "minute_candle") return "";
+    const minute = R.tipped_at - (R.tipped_at % 60);
+    if (R.then.at >= minute) return "The price in the minute of the post.";
+    if (R.then.at === minute - 60) return "The last trade before the post, in the minute before it.";
+    return `The last trade before the post, ${F.span(R.tipped_at - R.then.at)} before it.`;
+  }
+
   function receipt(R) {
     const tone = TONE[R.state];
     const isNew = R.state === "new";
-    const sell = SELL[R.sell.state];
+    const quiet = R.sell.state === "none" && R.sell.other_side_usd >= 10;   /* no trades in 24 hours, money still in the pool */
+    const sell = SELL[quiet ? "quiet" : R.sell.state];
     const banners = [];
     if (isNew) banners.push(["info", "Tracking starts now. Come back in a day to see how this pick is doing."]);
-    if (R.then.basis === "first_trade") banners.push(["info", `Nobody had traded this token yet when the tip was posted. Counted from the first trade, ${F.span(R.then.at - R.tipped_at)} later.`]);
+    if (R.then.basis === "first_trade") banners.push(["info", R.then.at <= R.tipped_at
+      ? "Trading in this token began in the minute the tip was posted. Counted from its first trade."
+      : `Nobody had traded this token yet when the tip was posted. Counted from the first trade, ${F.span(R.then.at - R.tipped_at)} later.`]);
     if (R.facts.launchpad && !R.facts.launchpad.completed) banners.push(["warn", "This token hasn't left its launchpad yet. Most never do."]);
     const quotes = R.sell.quotes.map((q) => `<div class="quote"><span class="k">Sell ${F.usd(q.sell_usd)} of it</span><span class="v">get about ${F.usd(q.get_usd)}</span></div>`).join("");
     const peak = R.peak && R.peak.value_usd > R.stake.usd * 1.15
-      ? `<div class="peak">Best moment to sell: <b class="num">${F.usd(R.peak.value_usd)}</b>, ${F.span(R.peak.at - R.then.at)} after the tip.${R.stake.value_usd < R.peak.value_usd * 0.5 ? " It didn't last." : ""}</div>`
+      ? `<div class="peak">Best moment to sell: <b class="num">${F.usd(R.peak.value_usd)}</b>, about ${F.span(R.peak.at - R.tipped_at)} after the tip.${R.stake.value_usd < R.peak.value_usd * 0.5 ? " It didn't last." : ""}</div>`
       : R.series && R.series.length > 2 && !isNew ? `<div class="peak">It never traded more than 15% above the tip price.</div>` : `<div style="height:14px"></div>`;
-    const why = R.state === "dead"
+    const why = R.state === "dead" && quiet
+      ? "Nobody has traded it in the last 24 hours, so it counts as $0 until someone does."
+      : R.state === "dead"
       ? "There is almost no money left to sell into, so the tokens can't be turned back into dollars."
       : "What you would get by selling today, after the price drop your own sale would cause.";
     const wallet = R.wallet
@@ -203,6 +219,7 @@
           <div class="kv"><span class="k">${isNew ? "Price when added" : "Price when tipped"}</span><span class="v">${F.price(R.then.price_usd)}</span></div>
           <div class="kv"><span class="k">Price now</span><span class="v">${F.price(R.now.price_usd)}</span></div>
           ${isNew ? "" : `<div class="kv"><span class="k">Change</span><span class="v ${tone}">${F.pct(R.change_pct)}</span></div>`}
+          ${thenNote(R) ? `<div class="kv-note">${thenNote(R)}</div>` : ""}
         </div>
         <div class="cut"></div>
         ${isNew ? `<div class="outcome"><div class="l">$100 put in now is being tracked</div><div class="why">The receipt will show what it's worth each time you open it.</div></div><div style="height:12px"></div>` : `
@@ -309,10 +326,10 @@
   function sheetHow() {
     return `<div class="grab"></div><h2>How this is counted</h2>
       <ul class="howlist">
-        <li><div class="t">Price when tipped</div><div class="d">The traded price in the minute the tip was posted, from the token's largest pool. For forwarded messages that's the original posting time, not the time you forwarded it.</div></li>
+        <li><div class="t">Price when tipped</div><div class="d">The last traded price before the tip was posted: the close of the last full minute before it, from the token's largest pool, so no trade made after the tip counts. For forwarded messages that's the original posting time, not the time you forwarded it.</div></li>
         <li><div class="t">$100 then, how much now</div><div class="d">We imagine $100 put in at that price and sold today. The result includes the price drop your own sale would cause. A token that can't be sold counts as $0.</div></li>
         <li><div class="t">Can you sell it</div><div class="d">An estimate from how much money sits in the largest pool. Real trades also pay a small fee and can go through several pools.</div></li>
-        <li><div class="t">Best moment</div><div class="d">The highest hourly price since the tip. Nobody sells exactly there, it only shows how far the price ran before today.</div></li>
+        <li><div class="t">Best moment</div><div class="d">The highest price since the tip, from hourly candles (15-minute ones in the first three days), so its time is approximate. Nobody sells exactly there, it only shows how far the price ran before today.</div></li>
         <li><div class="t">Where the numbers come from</div><div class="d">Prices, pools, holders and token facts: Coingecko API. Who can create more of a token or freeze it: read straight from Solana. Labels like “easily” and “lost more than half” are ours.</div></li>
         <li><div class="t">What this is not</div><div class="d">A record of the past, not advice. A good track record doesn't make the next tip safe.</div></li>
       </ul>

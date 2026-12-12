@@ -39,6 +39,15 @@ class Views:
         return {"tips": len(rows), "staked_usd": F.STAKE_USD * len(rows),
                 "value_usd": round(sum(r["stake"]["value_usd"] for r in rows), 2)}
 
+    async def others(self, source_id: str, receipt_id: str) -> dict:
+        """The source's tips on file besides receipt_id that have an outcome already, so not the ones still tracking
+        from today's price: {tips, up, average_usd}. up: worth more than the $100 put in."""
+        rows = [r for r in await self.scored(await self.store.receipts_of_source(source_id))
+                if r["id"] != receipt_id and r["state"] != "new"]
+        values = [r["stake"]["value_usd"] for r in rows]
+        return {"tips": len(values), "up": sum(1 for v in values if v > F.STAKE_USD),
+                "average_usd": round(sum(values) / len(values), 2) if values else 0.0}
+
     # ---------- GET /api/ledger ----------
 
     async def ledger(self, user_id: int, scope: str) -> dict:
