@@ -6,7 +6,7 @@ Forward a Solana token tip to the Receipts bot in Telegram and get a receipt: th
 
 [Open @TipReceiptsBot](https://t.me/TipReceiptsBot) · by FW
 
-TODO: live demo link (the mini app) and demo video link go here.
+Live demo: [@TipReceiptsBot](https://t.me/TipReceiptsBot) in Telegram, the mini app opens from the bot. Demo video (2:20): https://youtu.be/DxHirwNpB8o
 
 <img src="docs/receipt.png" width="300" alt="A receipt: a tip from Max, JIMMY, $100 put in at the tip is $8.76 today">
 
