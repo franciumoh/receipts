@@ -1,0 +1,434 @@
+[
+ {
+  "pool": "NBC / SOL",
+  "address": "8aJMHSuuChfQKLraVCvvARSqJDCfGbSitsE95wqoRAqB",
+  "real_sol": 0.578306497,
+  "formula_sol": 0.289153248499992,
+  "jupiter_sol": 0.285538831,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "NBC / SOL",
+  "address": "8aJMHSuuChfQKLraVCvvARSqJDCfGbSitsE95wqoRAqB",
+  "real_sol": 0.578306497,
+  "formula_sol": 0.5667403670599852,
+  "jupiter_sol": 0.55965611,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "NBC / SOL",
+  "address": "8aJMHSuuChfQKLraVCvvARSqJDCfGbSitsE95wqoRAqB",
+  "real_sol": 0.578306497,
+  "formula_sol": 0.6072218218499857,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "NBC / SOL",
+  "address": "8aJMHSuuChfQKLraVCvvARSqJDCfGbSitsE95wqoRAqB",
+  "real_sol": 0.578306497,
+  "formula_sol": 1.7349194909999976,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "ABF / SOL",
+  "address": "6KcqUqsexa85gpwpDGhutBJJ4pp13FUGCi1zfq12uEb",
+  "real_sol": 0.602522309,
+  "formula_sol": 0.301261154499989,
+  "jupiter_sol": 0.297495388,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "ABF / SOL",
+  "address": "6KcqUqsexa85gpwpDGhutBJJ4pp13FUGCi1zfq12uEb",
+  "real_sol": 0.602522309,
+  "formula_sol": 0.5904718628199922,
+  "jupiter_sol": 0.583090962,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "ABF / SOL",
+  "address": "6KcqUqsexa85gpwpDGhutBJJ4pp13FUGCi1zfq12uEb",
+  "real_sol": 0.602522309,
+  "formula_sol": 0.6326484244499837,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "ABF / SOL",
+  "address": "6KcqUqsexa85gpwpDGhutBJJ4pp13FUGCi1zfq12uEb",
+  "real_sol": 0.602522309,
+  "formula_sol": 1.807566926999999,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "PEPEMAS / SOL",
+  "address": "8BvmRxyidHoUkPG89qiMnMa7RHMK18XdqHPGUfNP9SvP",
+  "real_sol": 0.761908764,
+  "formula_sol": 0.3809543819999889,
+  "jupiter_sol": 0.37619245,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "PEPEMAS / SOL",
+  "address": "8BvmRxyidHoUkPG89qiMnMa7RHMK18XdqHPGUfNP9SvP",
+  "real_sol": 0.761908764,
+  "formula_sol": 0.7466705887199834,
+  "jupiter_sol": 0.737337204,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "PEPEMAS / SOL",
+  "address": "8BvmRxyidHoUkPG89qiMnMa7RHMK18XdqHPGUfNP9SvP",
+  "real_sol": 0.761908764,
+  "formula_sol": 0.8000042021999993,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "PEPEMAS / SOL",
+  "address": "8BvmRxyidHoUkPG89qiMnMa7RHMK18XdqHPGUfNP9SvP",
+  "real_sol": 0.761908764,
+  "formula_sol": 2.2857262919999943,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "Horse / SOL",
+  "address": "896FnVSXC5HYWgt4nPZ6KbZKiae1q3oG2kDWEd86FPFz",
+  "real_sol": 0.934973513,
+  "formula_sol": 0.46748675649999827,
+  "jupiter_sol": 0.46164317,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "Horse / SOL",
+  "address": "896FnVSXC5HYWgt4nPZ6KbZKiae1q3oG2kDWEd86FPFz",
+  "real_sol": 0.934973513,
+  "formula_sol": 0.9162740427399924,
+  "jupiter_sol": 0.904820615,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "Horse / SOL",
+  "address": "896FnVSXC5HYWgt4nPZ6KbZKiae1q3oG2kDWEd86FPFz",
+  "real_sol": 0.934973513,
+  "formula_sol": 0.9817221886499906,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "Horse / SOL",
+  "address": "896FnVSXC5HYWgt4nPZ6KbZKiae1q3oG2kDWEd86FPFz",
+  "real_sol": 0.934973513,
+  "formula_sol": 2.8049205389999896,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "TAC / SOL",
+  "address": "96NuDotBtHYL3y1ZKwxiqyefudEg46EQamhPvzuXiqCt",
+  "real_sol": 0.98078306,
+  "formula_sol": 0.4903915299999897,
+  "jupiter_sol": 0.484261633,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "TAC / SOL",
+  "address": "96NuDotBtHYL3y1ZKwxiqyefudEg46EQamhPvzuXiqCt",
+  "real_sol": 0.98078306,
+  "formula_sol": 0.9611673987999958,
+  "jupiter_sol": 0.949152804,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "TAC / SOL",
+  "address": "96NuDotBtHYL3y1ZKwxiqyefudEg46EQamhPvzuXiqCt",
+  "real_sol": 0.98078306,
+  "formula_sol": 1.0298222129999919,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "TAC / SOL",
+  "address": "96NuDotBtHYL3y1ZKwxiqyefudEg46EQamhPvzuXiqCt",
+  "real_sol": 0.98078306,
+  "formula_sol": 2.9423491799999906,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "AgenC / SOL",
+  "address": "3ot4zf9VGnsN84w9hXAAaNPkQAbP7bp2BCoovBD5bBQi",
+  "real_sol": 1.010994444,
+  "formula_sol": 0.5054972219999998,
+  "jupiter_sol": 0.499178504,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "AgenC / SOL",
+  "address": "3ot4zf9VGnsN84w9hXAAaNPkQAbP7bp2BCoovBD5bBQi",
+  "real_sol": 1.010994444,
+  "formula_sol": 0.9907745551199949,
+  "jupiter_sol": 0.978389872,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "AgenC / SOL",
+  "address": "3ot4zf9VGnsN84w9hXAAaNPkQAbP7bp2BCoovBD5bBQi",
+  "real_sol": 1.010994444,
+  "formula_sol": 1.0615441661999958,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "AgenC / SOL",
+  "address": "3ot4zf9VGnsN84w9hXAAaNPkQAbP7bp2BCoovBD5bBQi",
+  "real_sol": 1.010994444,
+  "formula_sol": 3.03298333199999,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "YOYOCHAN / SOL",
+  "address": "3qEXksNMCs5xVgEcnzBqeUtUf7UpLCAu4RuCRUe3SAH5",
+  "real_sol": 1.039671402,
+  "formula_sol": 0.5198357009999912,
+  "jupiter_sol": 0.513337751,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "YOYOCHAN / SOL",
+  "address": "3qEXksNMCs5xVgEcnzBqeUtUf7UpLCAu4RuCRUe3SAH5",
+  "real_sol": 1.039671402,
+  "formula_sol": 1.0188779739599845,
+  "jupiter_sol": 1.006141997,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "YOYOCHAN / SOL",
+  "address": "3qEXksNMCs5xVgEcnzBqeUtUf7UpLCAu4RuCRUe3SAH5",
+  "real_sol": 1.039671402,
+  "formula_sol": 1.0916549720999995,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "YOYOCHAN / SOL",
+  "address": "3qEXksNMCs5xVgEcnzBqeUtUf7UpLCAu4RuCRUe3SAH5",
+  "real_sol": 1.039671402,
+  "formula_sol": 3.1190142059999912,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "SANTAMUS / SOL",
+  "address": "A5AFXrEqVHpSVGg3XhZZP9XyXdpuALj1Bn2H1xHg1rPS",
+  "real_sol": 1.14162227,
+  "formula_sol": 0.570811134999995,
+  "jupiter_sol": 0.563675993,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "SANTAMUS / SOL",
+  "address": "A5AFXrEqVHpSVGg3XhZZP9XyXdpuALj1Bn2H1xHg1rPS",
+  "real_sol": 1.14162227,
+  "formula_sol": 1.1187898245999834,
+  "jupiter_sol": 1.10480495,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "SANTAMUS / SOL",
+  "address": "A5AFXrEqVHpSVGg3XhZZP9XyXdpuALj1Bn2H1xHg1rPS",
+  "real_sol": 1.14162227,
+  "formula_sol": 1.1987033834999994,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "SANTAMUS / SOL",
+  "address": "A5AFXrEqVHpSVGg3XhZZP9XyXdpuALj1Bn2H1xHg1rPS",
+  "real_sol": 1.14162227,
+  "formula_sol": 3.4248668099999913,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "INUTILITY / SOL",
+  "address": "HQbyFUab4RNSqAPCvwk2GUpPhZbFHMaNK2JykSvSPaAn",
+  "real_sol": 1.148472658,
+  "formula_sol": 0.574236328999983,
+  "jupiter_sol": 0.567058373,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "INUTILITY / SOL",
+  "address": "HQbyFUab4RNSqAPCvwk2GUpPhZbFHMaNK2JykSvSPaAn",
+  "real_sol": 1.148472658,
+  "formula_sol": 1.1255032048399922,
+  "jupiter_sol": 1.111434413,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "INUTILITY / SOL",
+  "address": "HQbyFUab4RNSqAPCvwk2GUpPhZbFHMaNK2JykSvSPaAn",
+  "real_sol": 1.148472658,
+  "formula_sol": 1.2058962908999955,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "INUTILITY / SOL",
+  "address": "HQbyFUab4RNSqAPCvwk2GUpPhZbFHMaNK2JykSvSPaAn",
+  "real_sol": 1.148472658,
+  "formula_sol": 3.445417973999988,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "USELESS / SOL",
+  "address": "Gj83B9aTc9dpQUgXMT2gQTB9mEkuZo3WoXHFB2AXCxev",
+  "real_sol": 1.151317226,
+  "formula_sol": 0.5756586129999964,
+  "jupiter_sol": 0.568462878,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "USELESS / SOL",
+  "address": "Gj83B9aTc9dpQUgXMT2gQTB9mEkuZo3WoXHFB2AXCxev",
+  "real_sol": 1.151317226,
+  "formula_sol": 1.1282908814799852,
+  "jupiter_sol": 1.114187243,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "USELESS / SOL",
+  "address": "Gj83B9aTc9dpQUgXMT2gQTB9mEkuZo3WoXHFB2AXCxev",
+  "real_sol": 1.151317226,
+  "formula_sol": 1.2088830872999947,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "USELESS / SOL",
+  "address": "Gj83B9aTc9dpQUgXMT2gQTB9mEkuZo3WoXHFB2AXCxev",
+  "real_sol": 1.151317226,
+  "formula_sol": 3.4539516779999992,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "X-Grok / SOL",
+  "address": "8K56P8CuiD8MiJEEcquoHUs7ptwpSR6rJ2JJ6ffAiSRf",
+  "real_sol": 1.152070634,
+  "formula_sol": 0.5760353169999906,
+  "jupiter_sol": 0.568834873,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "X-Grok / SOL",
+  "address": "8K56P8CuiD8MiJEEcquoHUs7ptwpSR6rJ2JJ6ffAiSRf",
+  "real_sol": 1.152070634,
+  "formula_sol": 1.129029221319994,
+  "jupiter_sol": 1.114916355,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "X-Grok / SOL",
+  "address": "8K56P8CuiD8MiJEEcquoHUs7ptwpSR6rJ2JJ6ffAiSRf",
+  "real_sol": 1.152070634,
+  "formula_sol": 1.209674165699987,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "X-Grok / SOL",
+  "address": "8K56P8CuiD8MiJEEcquoHUs7ptwpSR6rJ2JJ6ffAiSRf",
+  "real_sol": 1.152070634,
+  "formula_sol": 3.456211901999991,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "WTIC / SOL",
+  "address": "4zvYYQ2aaxbYSo46AFLyhPEJ7rSy82m98DNb4oR8PxT9",
+  "real_sol": 1.153813426,
+  "formula_sol": 0.5769067129999932,
+  "jupiter_sol": 0.569695376,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "WTIC / SOL",
+  "address": "4zvYYQ2aaxbYSo46AFLyhPEJ7rSy82m98DNb4oR8PxT9",
+  "real_sol": 1.153813426,
+  "formula_sol": 1.1307371574799836,
+  "jupiter_sol": 1.116602941,
+  "same_pool": true,
+  "answer": null
+ },
+ {
+  "pool": "WTIC / SOL",
+  "address": "4zvYYQ2aaxbYSo46AFLyhPEJ7rSy82m98DNb4oR8PxT9",
+  "real_sol": 1.153813426,
+  "formula_sol": 1.211504097299992,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ },
+ {
+  "pool": "WTIC / SOL",
+  "address": "4zvYYQ2aaxbYSo46AFLyhPEJ7rSy82m98DNb4oR8PxT9",
+  "real_sol": 1.153813426,
+  "formula_sol": 3.461440277999991,
+  "jupiter_sol": null,
+  "same_pool": false,
+  "answer": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+ }
+]

@@ -1,0 +1,4092 @@
+{
+ "latest_candle_of_25_tokens": {
+  "asked_at_unix": 1797945752,
+  "rows": [
+   {
+    "token": "AOF",
+    "mint": "DE2NzoQFHybNmFpE5CTwtYcRfUeoYtGAEG9XtEi3pump",
+    "pool": "Cyd88iQUVVDVGv9BmFiYadPyHiUHTWEU4Vcs6nSDQXkW",
+    "age_s": 560552,
+    "candle": [
+     1797385200,
+     1.10242237962869e-06,
+     1.10242237962869e-06,
+     1.10242237962869e-06,
+     1.10242237962869e-06,
+     132.91580838205476
+    ],
+    "padded": [
+     1797385200,
+     1.10242237962869e-06,
+     1.10242237962869e-06,
+     1.10242237962869e-06,
+     1.10242237962869e-06,
+     132.91580838205476
+    ],
+    "padded_age_s": 560552
+   },
+   {
+    "token": "BONK",
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "pool": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+    "age_s": 32,
+    "candle": [
+     1797945720,
+     1.8758044990830556e-06,
+     1.8762540862442568e-06,
+     1.8758044990830556e-06,
+     1.8762540862442568e-06,
+     12.881107043344555
+    ],
+    "padded": [
+     1797945720,
+     1.8758044990830556e-06,
+     1.8762540862442568e-06,
+     1.8758044990830556e-06,
+     1.8762540862442568e-06,
+     12.881107043344555
+    ],
+    "padded_age_s": 32
+   },
+   {
+    "token": "CLAUDIA",
+    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+    "age_s": 32,
+    "candle": [
+     1797945720,
+     0.009510875051164004,
+     0.009510875051164004,
+     0.009458188486319494,
+     0.009458188486319494,
+     0.0421517505938594
+    ],
+    "padded": [
+     1797945720,
+     0.009510875051164004,
+     0.009510875051164004,
+     0.009458188486319494,
+     0.009458188486319494,
+     0.0421517505938594
+    ],
+    "padded_age_s": 32
+   },
+   {
+    "token": "CoT",
+    "mint": "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW",
+    "pool": "9rJezwX6hSnWFgkqtn7sr9nE2ubsz4xEMXnoeFbRrWE9",
+    "age_s": 9992,
+    "candle": [
+     1797935760,
+     0.005494590778304102,
+     0.005494590778304102,
+     0.005494590778304102,
+     0.005494590778304102,
+     472.962809703733
+    ],
+    "padded": [
+     1797935760,
+     0.005494590778304102,
+     0.005494590778304102,
+     0.005494590778304102,
+     0.005494590778304102,
+     472.962809703733
+    ],
+    "padded_age_s": 9992
+   },
+   {
+    "token": "DEXDATA",
+    "mint": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
+    "pool": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
+    "age_s": 272,
+    "candle": [
+     1797945480,
+     9.487294188101963e-05,
+     9.487294188101963e-05,
+     9.487294188101963e-05,
+     9.487294188101963e-05,
+     20.048454876146074
+    ],
+    "padded": [
+     1797945480,
+     9.487294188101963e-05,
+     9.487294188101963e-05,
+     9.487294188101963e-05,
+     9.487294188101963e-05,
+     20.048454876146074
+    ],
+    "padded_age_s": 272
+   },
+   {
+    "token": "ETCHY",
+    "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+    "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+    "age_s": 32,
+    "candle": [
+     1797945720,
+     0.007080193700105891,
+     0.007080193700105891,
+     0.007080193700105891,
+     0.007080193700105891,
+     0.013037050947946683
+    ],
+    "padded": [
+     1797945720,
+     0.007080193700105891,
+     0.007080193700105891,
+     0.007080193700105891,
+     0.007080193700105891,
+     0.013037050947946683
+    ],
+    "padded_age_s": 32
+   },
+   {
+    "token": "FIGHT",
+    "mint": "JDiBLtZMcD3E1gDe77ExAmdBAyWZS215gKcRY5Cypump",
+    "pool": "ADsZWKmXLyDr311J1GfcVy3dviGkR3DKniDspS41EShy",
+    "age_s": 861632,
+    "candle": [
+     1797084120,
+     1.11913855949075e-06,
+     1.11913855949075e-06,
+     1.11913855949075e-06,
+     1.11913855949075e-06,
+     0.5698238890694518
+    ],
+    "padded": [
+     1797084120,
+     1.11913855949075e-06,
+     1.11913855949075e-06,
+     1.11913855949075e-06,
+     1.11913855949075e-06,
+     0.5698238890694518
+    ],
+    "padded_age_s": 861632
+   },
+   {
+    "token": "FUNNY",
+    "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+    "pool": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+    "age_s": 32,
+    "candle": [
+     1797945720,
+     2.668837256435622e-06,
+     2.668837256435622e-06,
+     2.668837256435622e-06,
+     2.668837256435622e-06,
+     282.64691059363435
+    ],
+    "padded": [
+     1797945720,
+     2.668837256435622e-06,
+     2.668837256435622e-06,
+     2.668837256435622e-06,
+     2.668837256435622e-06,
+     282.64691059363435
+    ],
+    "padded_age_s": 32
+   },
+   {
+    "token": "HOGE",
+    "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+    "pool": "7CNC9gGegzEfFK8fLXiYUhdtMEeFPQZoND56U1Mxhnor",
+    "age_s": 152,
+    "candle": [
+     1797945600,
+     0.00025240291581635953,
+     0.00025240291581635953,
+     0.00025240291581635953,
+     0.00025240291581635953,
+     0.7470431907358366
+    ],
+    "padded": [
+     1797945600,
+     0.00025240291581635953,
+     0.00025240291581635953,
+     0.00025240291581635953,
+     0.00025240291581635953,
+     0.7470431907358366
+    ],
+    "padded_age_s": 152
+   },
+   {
+    "token": "JIMMY",
+    "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+    "pool": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+    "age_s": 92,
+    "candle": [
+     1797945660,
+     0.00018866680915860396,
+     0.00018866680915860396,
+     0.00018866680915860396,
+     0.00018866680915860396,
+     49.424496457597286
+    ],
+    "padded": [
+     1797945660,
+     0.00018866680915860396,
+     0.00018866680915860396,
+     0.00018866680915860396,
+     0.00018866680915860396,
+     49.424496457597286
+    ],
+    "padded_age_s": 92
+   },
+   {
+    "token": "Jellykit",
+    "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+    "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+    "age_s": 1052,
+    "candle": [
+     1797944700,
+     1.040415866646218e-05,
+     1.040415866646218e-05,
+     1.040415866646218e-05,
+     1.040415866646218e-05,
+     79.32698088457346
+    ],
+    "padded": [
+     1797944700,
+     1.040415866646218e-05,
+     1.040415866646218e-05,
+     1.040415866646218e-05,
+     1.040415866646218e-05,
+     79.32698088457346
+    ],
+    "padded_age_s": 1052
+   },
+   {
+    "token": "NETs",
+    "mint": "BXriDzitK4dFNcz8BjC83rYHUS88nDq8DVbiZ7ohJC1y",
+    "pool": "DcZjcu8s2ojgotpALM8PV4iFzZUpWPDyswzB1cGozYYp",
+    "age_s": 1031252,
+    "candle": [
+     1796914500,
+     0.00011930577425078069,
+     0.0007476301416331757,
+     1.2371937262241693e-06,
+     1.2371937262241693e-06,
+     7169.231020647276
+    ],
+    "padded": [
+     1796914500,
+     0.00011930577425078069,
+     0.0007476301416331757,
+     1.2371937262241693e-06,
+     1.2371937262241693e-06,
+     7169.231020647276
+    ],
+    "padded_age_s": 1031252
+   },
+   {
+    "token": "NEURABRAIN",
+    "mint": "HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump",
+    "pool": "HgFk2Qs3shU1bMVMwMyPRQ53SCXb7vGmg3JaHDYAany3",
+    "age_s": 732032,
+    "candle": [
+     1797213720,
+     1.967106275159528e-06,
+     1.967106275159528e-06,
+     1.967106275159528e-06,
+     1.967106275159528e-06,
+     49.88965179537512
+    ],
+    "padded": [
+     1797213720,
+     1.967106275159528e-06,
+     1.967106275159528e-06,
+     1.967106275159528e-06,
+     1.967106275159528e-06,
+     49.88965179537512
+    ],
+    "padded_age_s": 732032
+   },
+   {
+    "token": "NOAF",
+    "mint": "WEwBpi7fLoByGDdkocz4G64pGBeX4PfNiBqz2Zwpump",
+    "pool": "DAS1oDiBTKn7GSYTCKLzjB3xF4LPyZLb4MRNjQEsiHCd",
+    "age_s": 505892,
+    "candle": [
+     1797439860,
+     1.0726217073374748e-06,
+     1.0726217073374748e-06,
+     1.0726217073374748e-06,
+     1.0726217073374748e-06,
+     24.517824405399832
+    ],
+    "padded": [
+     1797439860,
+     1.0726217073374748e-06,
+     1.0726217073374748e-06,
+     1.0726217073374748e-06,
+     1.0726217073374748e-06,
+     24.517824405399832
+    ],
+    "padded_age_s": 505892
+   },
+   {
+    "token": "NUPU",
+    "mint": "ALcRNeHJn7mavuBNozTDCVjYQFoKK3otHZobrDDopump",
+    "pool": "BhVDrbvKY6AWzSLiYdeWAJB8icBVuywLsG2rK4LdnK6g",
+    "age_s": 15872,
+    "candle": [
+     1797929880,
+     2.0764131296820765e-06,
+     2.0764131296820765e-06,
+     2.0764131296820765e-06,
+     2.0764131296820765e-06,
+     2.809192243702331
+    ],
+    "padded": [
+     1797929880,
+     2.0764131296820765e-06,
+     2.0764131296820765e-06,
+     2.0764131296820765e-06,
+     2.0764131296820765e-06,
+     2.809192243702331
+    ],
+    "padded_age_s": 15872
+   },
+   {
+    "token": "OPCAT",
+    "mint": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+    "pool": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+    "age_s": 212,
+    "candle": [
+     1797945540,
+     0.0007123800276682945,
+     0.0007123800276682945,
+     0.0007123800276682945,
+     0.0007123800276682945,
+     0.07790418578609888
+    ],
+    "padded": [
+     1797945540,
+     0.0007123800276682945,
+     0.0007123800276682945,
+     0.0007123800276682945,
+     0.0007123800276682945,
+     0.07790418578609888
+    ],
+    "padded_age_s": 212
+   },
+   {
+    "token": "QNTS",
+    "mint": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+    "pool": "GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1",
+    "age_s": 572,
+    "candle": [
+     1797945180,
+     0.000212307493235665,
+     0.000212307493235665,
+     0.000212307493235665,
+     0.000212307493235665,
+     9.849512868131207
+    ],
+    "padded": [
+     1797945180,
+     0.000212307493235665,
+     0.000212307493235665,
+     0.000212307493235665,
+     0.000212307493235665,
+     9.849512868131207
+    ],
+    "padded_age_s": 572
+   },
+   {
+    "token": "Rings",
+    "mint": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
+    "pool": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t",
+    "age_s": 452,
+    "candle": [
+     1797945300,
+     0.003671906118821949,
+     0.003671906118821949,
+     0.003671906118821949,
+     0.003671906118821949,
+     24.01588165578783
+    ],
+    "padded": [
+     1797945300,
+     0.003671906118821949,
+     0.003671906118821949,
+     0.003671906118821949,
+     0.003671906118821949,
+     24.01588165578783
+    ],
+    "padded_age_s": 452
+   },
+   {
+    "token": "SHRINCS",
+    "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
+    "pool": "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
+    "age_s": 452,
+    "candle": [
+     1797945300,
+     7.036815108093737e-06,
+     7.036815108093737e-06,
+     7.036815108093737e-06,
+     7.036815108093737e-06,
+     0.5342663301332881
+    ],
+    "padded": [
+     1797945300,
+     7.036815108093737e-06,
+     7.036815108093737e-06,
+     7.036815108093737e-06,
+     7.036815108093737e-06,
+     0.5342663301332881
+    ],
+    "padded_age_s": 452
+   },
+   {
+    "token": "STONK",
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "pool": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+    "age_s": 92,
+    "candle": [
+     1797945660,
+     0.05415405049732288,
+     0.05415405049732288,
+     0.05415405049732288,
+     0.05415405049732288,
+     150.1694597224368
+    ],
+    "padded": [
+     1797945660,
+     0.05415405049732288,
+     0.05415405049732288,
+     0.05415405049732288,
+     0.05415405049732288,
+     150.1694597224368
+    ],
+    "padded_age_s": 92
+   },
+   {
+    "token": "TWO",
+    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+    "age_s": 32,
+    "candle": [
+     1797945720,
+     0.0017523529826733689,
+     0.001785239803138748,
+     0.0017523529826733689,
+     0.001767489412927502,
+     588.9022165883823
+    ],
+    "padded": [
+     1797945720,
+     0.0017523529826733689,
+     0.001785239803138748,
+     0.0017523529826733689,
+     0.001767489412927502,
+     588.9022165883823
+    ],
+    "padded_age_s": 32
+   },
+   {
+    "token": "USELESS",
+    "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+    "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+    "age_s": 92,
+    "candle": [
+     1797945660,
+     0.10712463894144503,
+     0.10712463894144503,
+     0.10712463894144503,
+     0.10712463894144503,
+     968.5082419822921
+    ],
+    "padded": [
+     1797945660,
+     0.10712463894144503,
+     0.10712463894144503,
+     0.10712463894144503,
+     0.10712463894144503,
+     968.5082419822921
+    ],
+    "padded_age_s": 92
+   },
+   {
+    "token": "WIF",
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "pool": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+    "age_s": 32,
+    "candle": [
+     1797945720,
+     0.1047969126588421,
+     0.1047969126588421,
+     0.10476276330140959,
+     0.10476276330140959,
+     580.6758959711503
+    ],
+    "padded": [
+     1797945720,
+     0.1047969126588421,
+     0.1047969126588421,
+     0.10476276330140959,
+     0.10476276330140959,
+     580.6758959711503
+    ],
+    "padded_age_s": 32
+   },
+   {
+    "token": "WOJAK",
+    "mint": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+    "pool": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
+    "age_s": 272,
+    "candle": [
+     1797945480,
+     0.000901179833507022,
+     0.000901179833507022,
+     0.000901179833507022,
+     0.000901179833507022,
+     0.06598283918243018
+    ],
+    "padded": [
+     1797945480,
+     0.000901179833507022,
+     0.000901179833507022,
+     0.000901179833507022,
+     0.000901179833507022,
+     0.06598283918243018
+    ],
+    "padded_age_s": 272
+   },
+   {
+    "token": "XMAS",
+    "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+    "pool": "CmNhLREBrAe4h5AjXqmq9uYgX4nAcoGwiwA9GSdLpuL6",
+    "age_s": 1232,
+    "candle": [
+     1797944520,
+     2.8433329867875203e-05,
+     2.8433329867875203e-05,
+     2.8037789405490018e-05,
+     2.8037789405490018e-05,
+     8.791401775862541
+    ],
+    "padded": [
+     1797944520,
+     2.8433329867875203e-05,
+     2.8433329867875203e-05,
+     2.8037789405490018e-05,
+     2.8037789405490018e-05,
+     8.791401775862541
+    ],
+    "padded_age_s": 1232
+   }
+  ]
+ },
+ "with_and_without_include_inactive_source": {
+  "asked_at_unix": 1797946801,
+  "rows": [
+   {
+    "tag": "simple+inactive",
+    "name": "AOF",
+    "price": "0.00000110242238",
+    "last_trade": "1797385248",
+    "age_h": 155.99
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "BONK",
+    "price": "0.00000187649247403929670991038334028785474157630627",
+    "last_trade": "1797946717",
+    "age_h": 0.02
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "CLAUDIA",
+    "price": "0.0094590174283875642166622756422924524026004162283146037376093776",
+    "last_trade": "1797946709",
+    "age_h": 0.03
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "CoT",
+    "price": "0.00549459077830410253048102702851793758932782031537039430262897356",
+    "last_trade": "1797935786",
+    "age_h": 3.06
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "DEXDATA",
+    "price": "0.000092848176780625363536731597333392095788973165246930028389213762",
+    "last_trade": "1797946296",
+    "age_h": 0.14
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "ETCHY",
+    "price": "0.0067982474951430394080645528676202132471938981835084906593209312",
+    "last_trade": "1797946711",
+    "age_h": 0.02
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "FIGHT",
+    "price": "0.000001119138559",
+    "last_trade": "1797084120",
+    "age_h": 239.63
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "FUNNY",
+    "price": "0.00000266883725643562204044553493664698191635605692844755745963575619",
+    "last_trade": "1797945730",
+    "age_h": 0.3
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "HOGE",
+    "price": "0.000251947380541462619681012091573212064684587437164397022308051086",
+    "last_trade": "1797946697",
+    "age_h": 0.03
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "JIMMY",
+    "price": "0.000189367647860803537656157348305362026727941659208817274418512436",
+    "last_trade": "1797946387",
+    "age_h": 0.11
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "Jellykit",
+    "price": "0.0000103477694675607188453444190656869219996843079422812438729530064",
+    "last_trade": "1797945985",
+    "age_h": 0.23
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "NETs",
+    "price": "0.000003868539703",
+    "last_trade": "1797026265",
+    "age_h": 255.7
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "NEURABRAIN",
+    "price": "0.000001967106275",
+    "last_trade": "1797213748",
+    "age_h": 203.63
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "NOAF",
+    "price": "0.000006494495226",
+    "last_trade": "1796813423",
+    "age_h": 314.83
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "NUPU",
+    "price": "0.00000207641312968207653272334374355276383595017314380331992710736436",
+    "last_trade": "1797929922",
+    "age_h": 4.69
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "OPCAT",
+    "price": "0.00073013510174281158722786500464464798890875482484236852882593285",
+    "last_trade": "1797946637",
+    "age_h": 0.04
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "QNTS",
+    "price": "0.000211801386440237452440997738365515372024790216010984135154838816",
+    "last_trade": "1797946410",
+    "age_h": 0.11
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "Rings",
+    "price": "0.00356752283853754256865519622128800148357370209383917090029926813",
+    "last_trade": "1797946708",
+    "age_h": 0.03
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "SHRINCS",
+    "price": "0.0000070454908515788983917532425163357399527379438862436191639541592",
+    "last_trade": "1797946055",
+    "age_h": 0.21
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "STONK",
+    "price": "0.0541697766826117302425733779523156058044714954",
+    "last_trade": "1797946410",
+    "age_h": 0.11
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "TWO",
+    "price": "0.001755466841556606853550552393897694889525975828272623587227603",
+    "last_trade": "1797946700",
+    "age_h": 0.03
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "USELESS",
+    "price": "0.108480657411786603012503332408830637908532800774545316116087565",
+    "last_trade": "1797946617",
+    "age_h": 0.05
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "WIF",
+    "price": "0.104608709747735830896372169436839378226358162",
+    "last_trade": "1797945848",
+    "age_h": 0.26
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "WOJAK",
+    "price": "0.00090335025555783193867653455570131261958815995171743340671956704",
+    "last_trade": "1797946658",
+    "age_h": 0.04
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "XMAS",
+    "price": "0.0000278125393452505919998480829686933286595184154085454539318425036",
+    "last_trade": "1797946421",
+    "age_h": 0.1
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "ORVS (graduate)",
+    "price": "0.00000000160480850383407045928352682337171114764436030910517679817158311",
+    "last_trade": "1797946536",
+    "age_h": 0.07
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "VENOM (graduate)",
+    "price": "0.0000000064873221625008355308869958652561712001343016655983755943171946",
+    "last_trade": "1797946721",
+    "age_h": 0.02
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "OFFROUTER (graduate)",
+    "price": "0.00000000208291140224818000314898493008167167447519877999229333338005787",
+    "last_trade": "1797946659",
+    "age_h": 0.04
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "Gemini (graduate)",
+    "price": "0.00003746809930979767156968016119690467003155398790155915485793317",
+    "last_trade": "1797946662",
+    "age_h": 0.04
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "ORVS (graduate)",
+    "price": "0.000044739828814542284763830984137071223701554813451360006711372868",
+    "last_trade": "1797946453",
+    "age_h": 0.1
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "VV (graduate)",
+    "price": "0.0000000015933769805034756159897174163625199339219724869778538287441503",
+    "last_trade": "1797946600",
+    "age_h": 0.06
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "gae (graduate)",
+    "price": "0.00000000083565720126962890102159681791297870786792257422283300224047668",
+    "last_trade": "1797946403",
+    "age_h": 0.11
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "kittylick (graduate)",
+    "price": "0.000000000434816511937625950691438608105090503358726746741272076426777164",
+    "last_trade": "1797946377",
+    "age_h": 0.12
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "WNFT (graduate)",
+    "price": "0.00000000135370969295590344747457106936879146740656030994000636465568041",
+    "last_trade": "1797946335",
+    "age_h": 0.13
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "Pipenv (graduate)",
+    "price": "0.00002311420750976104114359182140144057518356184220929668274608343",
+    "last_trade": "1797893085",
+    "age_h": 14.92
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "SOLC (graduate)",
+    "price": "0.0000229595666256028546295821639243514473939497361066122507472685486",
+    "last_trade": "1797913287",
+    "age_h": 9.31
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "SHIBMAS (graduate)",
+    "price": "0.0000226637854170940605195515161093399057180161116540339542074164829",
+    "last_trade": "1797932311",
+    "age_h": 4.02
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "Pilly (graduate)",
+    "price": "0.0000325086570339572117670834777786730824470209447092215043384917725",
+    "last_trade": "1797946692",
+    "age_h": 0.03
+   },
+   {
+    "tag": "simple+inactive",
+    "name": "SOLCASH",
+    "price": "0.00000386279482111335981754683592750900137505587322773782102465388032",
+    "last_trade": "1797946683",
+    "age_h": 0.03
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "AOF",
+    "price": "0.00000110242238",
+    "last_trade": "1797385248",
+    "age_h": 155.99
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "BONK",
+    "price": "0.000001876492474",
+    "last_trade": "1797946717",
+    "age_h": 0.02
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "CLAUDIA",
+    "price": "0.009459017428",
+    "last_trade": "1797946709",
+    "age_h": 0.03
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "CoT",
+    "price": "0.005494590778",
+    "last_trade": "1797935786",
+    "age_h": 3.06
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "DEXDATA",
+    "price": "0.00009284817678",
+    "last_trade": "1797946296",
+    "age_h": 0.14
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "ETCHY",
+    "price": "0.006798247495",
+    "last_trade": "1797946711",
+    "age_h": 0.02
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "FIGHT",
+    "price": "0.000001119138559",
+    "last_trade": "1797084120",
+    "age_h": 239.63
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "FUNNY",
+    "price": "0.000002668837256",
+    "last_trade": "1797945730",
+    "age_h": 0.3
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "HOGE",
+    "price": "0.0002519473805",
+    "last_trade": "1797946697",
+    "age_h": 0.03
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "JIMMY",
+    "price": "0.0001893676479",
+    "last_trade": "1797946387",
+    "age_h": 0.11
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "Jellykit",
+    "price": "0.00001034776947",
+    "last_trade": "1797945985",
+    "age_h": 0.23
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "NETs",
+    "price": "0.000003868539703",
+    "last_trade": "1797026265",
+    "age_h": 255.7
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "NEURABRAIN",
+    "price": "0.000001967106275",
+    "last_trade": "1797213748",
+    "age_h": 203.63
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "NOAF",
+    "price": "0.000006494495226",
+    "last_trade": "1796813423",
+    "age_h": 314.83
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "NUPU",
+    "price": "0.00000207641313",
+    "last_trade": "1797929922",
+    "age_h": 4.69
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "OPCAT",
+    "price": "0.0007301351017",
+    "last_trade": "1797946637",
+    "age_h": 0.05
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "QNTS",
+    "price": "0.0002118013864",
+    "last_trade": "1797946410",
+    "age_h": 0.11
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "Rings",
+    "price": "0.003567522839",
+    "last_trade": "1797946708",
+    "age_h": 0.03
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "SHRINCS",
+    "price": "0.000007045490852",
+    "last_trade": "1797946055",
+    "age_h": 0.21
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "STONK",
+    "price": "0.05416977668",
+    "last_trade": "1797946410",
+    "age_h": 0.11
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "TWO",
+    "price": "0.001755466842",
+    "last_trade": "1797946700",
+    "age_h": 0.03
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "USELESS",
+    "price": "0.1084806574",
+    "last_trade": "1797946617",
+    "age_h": 0.05
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "WIF",
+    "price": "0.1046087097",
+    "last_trade": "1797945848",
+    "age_h": 0.26
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "WOJAK",
+    "price": "0.0009033502556",
+    "last_trade": "1797946658",
+    "age_h": 0.04
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "XMAS",
+    "price": "0.00002781253935",
+    "last_trade": "1797946421",
+    "age_h": 0.11
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "ORVS (graduate)",
+    "price": "0.000000001604808504",
+    "last_trade": "1797946536",
+    "age_h": 0.07
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "VENOM (graduate)",
+    "price": "0.000000006487322163",
+    "last_trade": "1797946721",
+    "age_h": 0.02
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "OFFROUTER (graduate)",
+    "price": "0.000000002082911402",
+    "last_trade": "1797946659",
+    "age_h": 0.04
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "Gemini (graduate)",
+    "price": "0.00003694428609",
+    "last_trade": "1797946662",
+    "age_h": 0.04
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "ORVS (graduate)",
+    "price": "0.00004473982881",
+    "last_trade": "1797946453",
+    "age_h": 0.1
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "VV (graduate)",
+    "price": "0.000000001593376981",
+    "last_trade": "1797946600",
+    "age_h": 0.06
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "gae (graduate)",
+    "price": "0.0000000008356572013",
+    "last_trade": "1797946403",
+    "age_h": 0.11
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "kittylick (graduate)",
+    "price": "0.0000000004348165119",
+    "last_trade": "1797946377",
+    "age_h": 0.12
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "WNFT (graduate)",
+    "price": "0.000000001353709693",
+    "last_trade": "1797946335",
+    "age_h": 0.13
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "Pipenv (graduate)",
+    "price": "0.00002311420751",
+    "last_trade": "1797893085",
+    "age_h": 14.92
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "SOLC (graduate)",
+    "price": "0.00002295956663",
+    "last_trade": "1797913287",
+    "age_h": 9.31
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "SHIBMAS (graduate)",
+    "price": "0.00002266378542",
+    "last_trade": "1797932311",
+    "age_h": 4.02
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "Pilly (graduate)",
+    "price": "0.00003250865703",
+    "last_trade": "1797946692",
+    "age_h": 0.03
+   },
+   {
+    "tag": "multi+inactive",
+    "name": "SOLCASH",
+    "price": "0.000003862794821",
+    "last_trade": "1797946683",
+    "age_h": 0.03
+   },
+   {
+    "tag": "multi plain",
+    "name": "AOF",
+    "price": "0.00000110242238",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "BONK",
+    "price": "0.000001876492474",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "CLAUDIA",
+    "price": "0.009459017428",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "CoT",
+    "price": "0.005494590778",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "DEXDATA",
+    "price": "0.00009284817678",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "ETCHY",
+    "price": "0.006798247495",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "FIGHT",
+    "price": "0.00000145363705",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "FUNNY",
+    "price": "0.000002668837256",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "HOGE",
+    "price": "0.0002519473805",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "JIMMY",
+    "price": "0.0001893676479",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "Jellykit",
+    "price": "0.00001034776947",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "NETs",
+    "price": "0.000003868539703",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "NEURABRAIN",
+    "price": "0.000006614912295",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "NOAF",
+    "price": "0.000001072621707",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "NUPU",
+    "price": "0.00000207641313",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "OPCAT",
+    "price": "0.0007301351017",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "QNTS",
+    "price": "0.0002118013864",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "Rings",
+    "price": "0.003567522839",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "SHRINCS",
+    "price": "0.000007045490852",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "STONK",
+    "price": "0.05416977668",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "TWO",
+    "price": "0.001755466842",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "USELESS",
+    "price": "0.1084806574",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "WIF",
+    "price": "0.1046087097",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "WOJAK",
+    "price": "0.0009033502556",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "XMAS",
+    "price": "0.00002781253935",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "ORVS (graduate)",
+    "price": "0.00005891940403",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "VENOM (graduate)",
+    "price": "0.0000002922076087",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "OFFROUTER (graduate)",
+    "price": "0.00002257511466",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "Gemini (graduate)",
+    "price": "0.00001225375176",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "ORVS (graduate)",
+    "price": "0.00004473982881",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "VV (graduate)",
+    "price": "0.00005731318037",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "gae (graduate)",
+    "price": "0.0000000008356572013",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "kittylick (graduate)",
+    "price": "0.00000003807083987",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "WNFT (graduate)",
+    "price": "0.0000166234405",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "Pipenv (graduate)",
+    "price": "0.00002311420751",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "SOLC (graduate)",
+    "price": "0.00002295956663",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "SHIBMAS (graduate)",
+    "price": "0.00002266378542",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "Pilly (graduate)",
+    "price": "0.00003171155502",
+    "last_trade": null,
+    "age_h": null
+   },
+   {
+    "tag": "multi plain",
+    "name": "SOLCASH",
+    "price": "0.000003862794821",
+    "last_trade": null,
+    "age_h": null
+   }
+  ]
+ },
+ "graduated_in_the_last_3_hours": {
+  "what": "price_usd from tokens/multi without and with include_inactive_source=true, next to the latest one-minute candle of the pool the token moved to",
+  "first_run": {
+   "finished_at_unix": 1797947887,
+   "tokens_looked_at": 1150,
+   "rows": [
+    {
+     "mint": "3rDFB8UEqFivpPY118yLzzmWdtuzTaxLrzaeP5h74eHG",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.02,
+     "new_pool": "7ymNtNB2Mfv7u1eUW3k6hYrmPjev8Kb3mE3kuK6VYhok",
+     "without_flag": {
+      "price_usd": "0.00008747734192",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.00008632907307",
+      "last_trade_timestamp": "1797947811",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      6.019009780062359e-05,
+      8.843194655209585e-05,
+      5.982314582466665e-05,
+      8.516263656131434e-05,
+      0.41640990898942587
+     ],
+     "candle_asked_at_unix": 1797947870
+    },
+    {
+     "mint": "Bp1VxLzn5ZdvNjkE5QxwrRRdC3nv59sX6NW1W1FApump",
+     "symbol": "ASTS",
+     "hours_since_graduation": 0.03,
+     "new_pool": "65wAetqUV1MbbUKbFxd5njVP7sCbA6ukr3ikZvsV8Wpb",
+     "without_flag": {
+      "price_usd": "0.00001264705728",
+      "top_pool_dex": "pump-fun",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.00002693813651",
+      "last_trade_timestamp": "1797947767",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      2.479018453799703e-05,
+      2.784730077327135e-05,
+      2.4387635616190044e-05,
+      2.7654597542587723e-05,
+      653.8231500826828
+     ],
+     "candle_asked_at_unix": 1797947871
+    },
+    {
+     "mint": "GvjHqfVmgPoJuWWwqToMaY7Nsoi4BYY3gAtUpSyD63Rc",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.04,
+     "new_pool": "37KDssebfEyMQb4hjW7X6QcwyKBNRJKSKSdnLghrekS8",
+     "without_flag": {
+      "price_usd": "0.0000007246250978",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.0000001552146734",
+      "last_trade_timestamp": "1797947745",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947760,
+      3.8381244945843364e-05,
+      3.8381244945843364e-05,
+      1.933512535161767e-07,
+      7.246250977610534e-07,
+      0.6950829935810777
+     ],
+     "candle_asked_at_unix": 1797947871
+    },
+    {
+     "mint": "4GVLzrdEPegoPbfQLUmLgzh91sp9oEkF8Zr2etGdNohs",
+     "symbol": "kiti",
+     "hours_since_graduation": 0.05,
+     "new_pool": "874QvVgUvgeQRNccWMYEUthrvFMk5JaRXGdsAp5zreQ2",
+     "without_flag": {
+      "price_usd": "0.00006134112424",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.0001139479307",
+      "last_trade_timestamp": "1797947842",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      0.00010819448433910569,
+      0.00012016563800485035,
+      9.078041217231668e-05,
+      0.00010921951888926734,
+      1121.4918339661317
+     ],
+     "candle_asked_at_unix": 1797947871
+    },
+    {
+     "mint": "26kwwWzAUjouanC8WDB3Njpiho9RLCPsVXQWJi6AUUdw",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.08,
+     "new_pool": "4ukbKjbaCoVbTyaU9hnRK1g6ZhQrjprZWkYPQYQoHiuz",
+     "without_flag": {
+      "price_usd": "0.00002343480857",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.00003231463939",
+      "last_trade_timestamp": "1797947851",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      3.037532469296488e-05,
+      3.2317461137269235e-05,
+      2.99810004699193e-05,
+      3.2317461137269235e-05,
+      263.40666057611105
+     ],
+     "candle_asked_at_unix": 1797947871
+    },
+    {
+     "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+     "symbol": "Grinch",
+     "hours_since_graduation": 1.86,
+     "new_pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+     "without_flag": {
+      "price_usd": "0.0006166105168",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.0006166105168",
+      "last_trade_timestamp": "1797947793",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      0.0006455211187356986,
+      0.0006959275499646271,
+      0.0006008804302252661,
+      0.0006125070292110773,
+      31348.37953173905
+     ],
+     "candle_asked_at_unix": 1797947872
+    },
+    {
+     "mint": "6EF4ZMaMb2Se7o2wTZxrgG5ovzDEDGdg3k6vDp8Bhois",
+     "symbol": "JOB",
+     "hours_since_graduation": 0.1,
+     "new_pool": "8XnHPhnzyppexPJhb1oHSey4TnXqCD1gYf6aj7Hue2Ry",
+     "without_flag": {
+      "price_usd": "0.00002340035119",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.000000002235058235",
+      "last_trade_timestamp": "1797947683",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947640,
+      2.2350582347508933e-09,
+      2.2350582347508933e-09,
+      2.2350582347508933e-09,
+      2.2350582347508933e-09,
+      0.035909320122325436
+     ],
+     "candle_asked_at_unix": 1797947872
+    },
+    {
+     "mint": "FKmGPpHWsCDSWWCVusKYPCQjH63MgSZVJFwDTyjoRBpH",
+     "symbol": "CLANKER",
+     "hours_since_graduation": 0.1,
+     "new_pool": "8AWSofegn9KNh9s9egWzwfW3m3VuDwazEPDf1x2zLwC6",
+     "without_flag": {
+      "price_usd": "0.00002341833276",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.000000002006226812",
+      "last_trade_timestamp": "1797947606",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947580,
+      2.0062268121459547e-09,
+      2.0062268121459547e-09,
+      2.0062268121459547e-09,
+      2.0062268121459547e-09,
+      0.036151882798346864
+     ],
+     "candle_asked_at_unix": 1797947872
+    },
+    {
+     "mint": "Erp2KNvYiYvpN2XXK9Xxyzi2f89RMkGEUHYSBjPAC7P4",
+     "symbol": "BREED",
+     "hours_since_graduation": 0.11,
+     "new_pool": "52NagwMYV2eduVw4vbiaSox3cyGG9v1MUnBtZTpfBHp4",
+     "without_flag": {
+      "price_usd": "0.0000000001430980716",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.0000853318215",
+      "last_trade_timestamp": "1797947632",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      8.683120743326624e-05,
+      8.706320300719346e-05,
+      8.312809010413635e-05,
+      8.34636300979836e-05,
+      0.04460780226754433
+     ],
+     "candle_asked_at_unix": 1797947873
+    },
+    {
+     "mint": "9HDH2hAV9D8YFkN1L2AaCHcoqVFYdMvRYv1NmqWxc8Q8",
+     "symbol": "OFFROUTER",
+     "hours_since_graduation": 0.11,
+     "new_pool": "6TYempxaGAT36Cqho7PZaD6kC6QUcuEErn6fVBoddkH5",
+     "without_flag": {
+      "price_usd": "0.00002257260329",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.00000000135752138",
+      "last_trade_timestamp": "1797947826",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      8.338867267413265e-05,
+      8.878967504894549e-05,
+      7.476107816736959e-10,
+      1.357521379727446e-09,
+      262.26315935124956
+     ],
+     "candle_asked_at_unix": 1797947873
+    },
+    {
+     "mint": "8ShoCSrBkevezVyJoSNHgX4N2t7BEhpz6uGRT4zJpump",
+     "symbol": "ZOGE",
+     "hours_since_graduation": 2.54,
+     "new_pool": "GwcS4fVLnh9DE7vc4eGQ53o4fDFHpPRnHng1RpcZw6rj",
+     "without_flag": {
+      "price_usd": "0.00004470093366",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.00004407405469",
+      "last_trade_timestamp": "1797947841",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      4.282150289904047e-05,
+      4.523270668303608e-05,
+      4.153732844399373e-05,
+      4.523270668303608e-05,
+      618.939112149801
+     ],
+     "candle_asked_at_unix": 1797947873
+    },
+    {
+     "mint": "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump",
+     "symbol": "BUNK",
+     "hours_since_graduation": 2.74,
+     "new_pool": "EcNWGsZUd8tEqQJDiE9TZJTsUjpRAdSkMPQakwLek2c2",
+     "without_flag": {
+      "price_usd": "0.00006841111421",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.00006841111421",
+      "last_trade_timestamp": "1797947843",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      6.0249068075200295e-05,
+      6.932525298422308e-05,
+      5.9753542638217084e-05,
+      6.662434726274816e-05,
+      3647.38186365208
+     ],
+     "candle_asked_at_unix": 1797947873
+    },
+    {
+     "mint": "FqtTWBiW412BtgVFTshNmXNK49teb1LUzTg7CN2W1HtW",
+     "symbol": "SANTAMUS",
+     "hours_since_graduation": 1.98,
+     "new_pool": "A5AFXrEqVHpSVGg3XhZZP9XyXdpuALj1Bn2H1xHg1rPS",
+     "without_flag": {
+      "price_usd": "0.000001104360744",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.000001104360744",
+      "last_trade_timestamp": "1797945148",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797945120,
+      1.1187008006404644e-06,
+      1.1187008006404644e-06,
+      1.1043607444020697e-06,
+      1.1043607444020697e-06,
+      1.1229608225115952
+     ],
+     "candle_asked_at_unix": 1797947874
+    },
+    {
+     "mint": "Ah8eFgbMjxC9vn6pKr5oDDuKpWRAbXiyDdwk2chr2g4Q",
+     "symbol": "BUNK",
+     "hours_since_graduation": 2.34,
+     "new_pool": "9LtXp7QiMsxkUMVxVncDUoY5iJ8uspGDau62N9AwnB41",
+     "without_flag": {
+      "price_usd": "0.00003108689189",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.00003108689189",
+      "last_trade_timestamp": "1797943131",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797943080,
+      0.0003351429398113082,
+      0.0003433727059274248,
+      1.3244856559090157e-05,
+      3.1086891894340724e-05,
+      0.09057201893485643
+     ],
+     "candle_asked_at_unix": 1797947874
+    },
+    {
+     "mint": "DmnYN3BFToGKcejsrqEJ7m7kG6b7LTkJmx3xoq2HFsnL",
+     "symbol": "Grinch",
+     "hours_since_graduation": 1.04,
+     "new_pool": "GiMd5jo4XUzvE7g58nTgodvTDXt1LBpH4PCYwQjifsjb",
+     "without_flag": {
+      "price_usd": "0.08586167011",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.08586167011",
+      "last_trade_timestamp": "1797947357",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947340,
+      4.6402123692022886e-05,
+      4.6402123692022886e-05,
+      7.870404471832877e-07,
+      1.646828430590749e-06,
+      0.040981034647384326
+     ],
+     "candle_asked_at_unix": 1797947874
+    },
+    {
+     "mint": "7CCfdDYQVxwWUYDbgRF3W9i5SnXsAZoyGJLm5wZpcjXV",
+     "symbol": "BAOQI",
+     "hours_since_graduation": 1.75,
+     "new_pool": "YkJBMPiMKcw9n9XtCP2uR8ZRCGL8LnR41LaZHt8s1Fn",
+     "without_flag": {
+      "price_usd": "0.0003832389417",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.0003832389417",
+      "last_trade_timestamp": "1797944247",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797944220,
+      0.0004009566202001699,
+      0.0004009566202001699,
+      3.914936347900179e-06,
+      5.024001853600668e-06,
+      0.6089974961826599
+     ],
+     "candle_asked_at_unix": 1797947875
+    },
+    {
+     "mint": "2dAm5GJLUkN18Rh9u5B7unqwLk8nDHXcGt8QMXdGifzX",
+     "symbol": "SSI",
+     "hours_since_graduation": 1.94,
+     "new_pool": "GhNwfXDJj8VLoJ1aS2btEEbXiDok556J3paNYsyhqWN3",
+     "without_flag": {
+      "price_usd": "0.000002799705388",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.000002799705388",
+      "last_trade_timestamp": "1797943264",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797943260,
+      0.00020206650132471263,
+      0.00020206650132471263,
+      2.166247711599314e-06,
+      2.166247711599314e-06,
+      0.40007847628200127
+     ],
+     "candle_asked_at_unix": 1797947875
+    },
+    {
+     "mint": "9ok1xdrCVe5X1XvC2Q4QNGtM5MGZy5srE4CrGU7uu9gu",
+     "symbol": "Grinch",
+     "hours_since_graduation": 1.31,
+     "new_pool": "jvc4g9aNBmVSu9qhJqtgvAezkhw27yW8Bfbai8xbi8v",
+     "without_flag": {
+      "price_usd": "0.00000000294372959",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.00000000294372959",
+      "last_trade_timestamp": "1797945777",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797945720,
+      2.740134081182767e-06,
+      2.740134081182767e-06,
+      2.740134081182767e-06,
+      2.740134081182767e-06,
+      0.0012046278175024503
+     ],
+     "candle_asked_at_unix": 1797947875
+    },
+    {
+     "mint": "Djrx17RTABmh37r8jMKFHFBtj7kWQbUmkS2uPwh6uEih",
+     "symbol": "SHAREHOLDE",
+     "hours_since_graduation": 1.19,
+     "new_pool": "XLtwEfQA38dhrjqtKam3yCBqEsbSLVcJMv8kdMHCYV9",
+     "without_flag": {
+      "price_usd": "0.000007008267417",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.000007008267417",
+      "last_trade_timestamp": "1797945953",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797945900,
+      0.00041831794385238316,
+      0.0004224528167262986,
+      5.687887035214955e-06,
+      5.687887035214955e-06,
+      0.361871326727467
+     ],
+     "candle_asked_at_unix": 1797947876
+    },
+    {
+     "mint": "3th4xo3AU1CDV89ivTDAMtw171M7YfHrn8eAycYkb2VC",
+     "symbol": "WNFT",
+     "hours_since_graduation": 0.86,
+     "new_pool": "9GQWQAA8mrfDFcJ5axGLfgJeA7M7cmu1B8Lm6RJ5Pob5",
+     "without_flag": {
+      "price_usd": "0.000001398509952",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947870
+     },
+     "with_flag": {
+      "price_usd": "0.000001398509952",
+      "last_trade_timestamp": "1797947598",
+      "asked_at_unix": 1797947870
+     },
+     "new_pool_latest_minute_candle": [
+      1797947700,
+      0.00019363040463068315,
+      0.0002106213241841661,
+      9.72372676479802e-07,
+      1.3754666933552e-06,
+      0.9699590194082897
+     ],
+     "candle_asked_at_unix": 1797947876
+    },
+    {
+     "mint": "6uRffVjQ9kE74jQJXQ9QDie6PpwkafezwDRpdtLksWdP",
+     "symbol": "BUNK",
+     "hours_since_graduation": 1.97,
+     "new_pool": "BV4BBHUkDNC9Z7dYCVqXMQBKv6ksKHfvfZEZLJYz7or5",
+     "without_flag": {
+      "price_usd": "0.000003585719733",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.000003585719733",
+      "last_trade_timestamp": "1797943760",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797943740,
+      1.8370029224132275e-05,
+      1.8370029224132275e-05,
+      3.5857197332723466e-06,
+      5.577967690938406e-06,
+      0.052232963563864504
+     ],
+     "candle_asked_at_unix": 1797947877
+    },
+    {
+     "mint": "FDfHZ43V2wsV2KKuxKw699zW7aqZsjGqXMJfuf6AupyT",
+     "symbol": "BUNK",
+     "hours_since_graduation": 0.72,
+     "new_pool": "EnFDWk8kLaSzwsWuG3z9UqiVJjjMxtEHz9FK73xL7E51",
+     "without_flag": {
+      "price_usd": "0.0002122802",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.0002122802",
+      "last_trade_timestamp": "1797947868",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      0.00020992174895147976,
+      0.00020992174895147976,
+      0.00020992174895147976,
+      0.00020992174895147976,
+      0.0026743233113772505
+     ],
+     "candle_asked_at_unix": 1797947877
+    },
+    {
+     "mint": "H31Ac9R9MHeakibvkeLd3y5wcCmQyj9m1VGB5MAcSpnb",
+     "symbol": "BUNK",
+     "hours_since_graduation": 1.19,
+     "new_pool": "E9WAWfbFDa7n5KHxkxE2qUr2KoY9Gdox2C7wpm1j8kC3",
+     "without_flag": {
+      "price_usd": "0.00001857664573",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.00001857664573",
+      "last_trade_timestamp": "1797945033",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797945000,
+      0.00016714858783274333,
+      0.00016714858783274333,
+      6.856038074025357e-12,
+      1.6888074314347227e-06,
+      0.03192916147997662
+     ],
+     "candle_asked_at_unix": 1797947877
+    },
+    {
+     "mint": "48prDg78wqkusP5zHmFCSnf5oHzQsKs8fzNWSq9mEsy3",
+     "symbol": "FOODCOIN",
+     "hours_since_graduation": 1.41,
+     "new_pool": "5F6QRTXNivkyx9oJ2DRYccaf5PVBpykBMnuGVG3Fynwh",
+     "without_flag": {
+      "price_usd": "0.00001407302358",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.00001407302358",
+      "last_trade_timestamp": "1797944943",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797944940,
+      0.00014700825012774877,
+      0.00015882206658823778,
+      4.43113197019833e-06,
+      4.43113197019833e-06,
+      0.02754290380006233
+     ],
+     "candle_asked_at_unix": 1797947878
+    },
+    {
+     "mint": "2Kka5L9GYHBRHJsKWzA5njvGeyEyJZ4zPsSWLWtia3Zw",
+     "symbol": "BUNK",
+     "hours_since_graduation": 2.69,
+     "new_pool": "4PuTyUxNRdD3PTQ81gWinKMGjj6r9hzogVeERL6MQzun",
+     "without_flag": {
+      "price_usd": "0.000005682474878",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.000005682474878",
+      "last_trade_timestamp": "1797940107",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797940080,
+      9.558229542281075e-05,
+      9.613193207026196e-05,
+      1.0382938785092314e-06,
+      4.686474875522581e-06,
+      0.07498604972360913
+     ],
+     "candle_asked_at_unix": 1797947878
+    },
+    {
+     "mint": "FumqzrdYVyj7Y76WrmfE6oaHBxMgXrHwEXtvpxi8pump",
+     "symbol": "솔라나",
+     "hours_since_graduation": 2.87,
+     "new_pool": "4fzPTmCPHq9TTy4TnjFGLmmWQxQAUZgYYuLqW7Wyb4mQ",
+     "without_flag": {
+      "price_usd": "0.00000000036771312",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.00000000036771312",
+      "last_trade_timestamp": "1797941365",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797941340,
+      3.677131200031863e-10,
+      3.677131200031863e-10,
+      3.677131200031863e-10,
+      3.677131200031863e-10,
+      0.1141548130710856
+     ],
+     "candle_asked_at_unix": 1797947878
+    },
+    {
+     "mint": "7n5hqy6mWTB5VM14c9WRsR8C54y8jtBcQtRCfy6Upump",
+     "symbol": "Grinch",
+     "hours_since_graduation": 1.03,
+     "new_pool": "BEGNoB373iH8XApAntEauqxxTu87vHwPDn4gj3smx7Jw",
+     "without_flag": {
+      "price_usd": "0.0000000003662981776",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.0000000003662981776",
+      "last_trade_timestamp": "1797946830",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947640,
+      3.662981775798402e-10,
+      3.662981775798402e-10,
+      3.662981775798402e-10,
+      3.662981775798402e-10,
+      0.11371328213283692
+     ],
+     "candle_asked_at_unix": 1797947879
+    },
+    {
+     "mint": "DCK7ZFkA3WNi7PkSGegV1yL34YsckcN966uaJuUTpump",
+     "symbol": "BUNK",
+     "hours_since_graduation": 1.56,
+     "new_pool": "TMADa5wMMzu8bjKxj9sQSz3ZgxxrB7rJQXXCUBbS2gf",
+     "without_flag": {
+      "price_usd": "0.0000000003646058816",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.0000000003646058816",
+      "last_trade_timestamp": "1797945747",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797945720,
+      3.646058815901944e-10,
+      3.646058815901944e-10,
+      3.646058815901944e-10,
+      3.646058815901944e-10,
+      0.11323191448644228
+     ],
+     "candle_asked_at_unix": 1797947879
+    },
+    {
+     "mint": "2rgJ3pxSv4XTSq4oE3Z3PNvREJ5UXndadPWvVeZ6pump",
+     "symbol": "Pilly",
+     "hours_since_graduation": 0.49,
+     "new_pool": "DvQz5C2vk8Ss5ubk18Z7WD442VofyiXHrjHppxaQ9CDE",
+     "without_flag": {
+      "price_usd": "0.00004947019844",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.00004947019844",
+      "last_trade_timestamp": "1797947852",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      4.8291312862696507e-05,
+      5.226157149457832e-05,
+      4.6898235612789855e-05,
+      4.947019843721729e-05,
+      858.7469793018454
+     ],
+     "candle_asked_at_unix": 1797947879
+    },
+    {
+     "mint": "5YTTGkGbJiPFRHbAcRrKceD3YAS88mRRu2k9WdBqpump",
+     "symbol": "BUNK",
+     "hours_since_graduation": 1.94,
+     "new_pool": "FsFqFsJjv66nxjK7V8JXi2uYkdqTWWxheQ3BJet46V84",
+     "without_flag": {
+      "price_usd": "0.0000000003618194512",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.0000000003618194512",
+      "last_trade_timestamp": "1797945631",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797945600,
+      3.6181945120435716e-10,
+      3.6181945120435716e-10,
+      3.6181945120435716e-10,
+      3.6181945120435716e-10,
+      0.11224747437682543
+     ],
+     "candle_asked_at_unix": 1797947880
+    },
+    {
+     "mint": "CJurEJzPnEVpys1MzK82uJArcWwp8weSm3jQW25hpump",
+     "symbol": "BUNK",
+     "hours_since_graduation": 2.33,
+     "new_pool": "HyjNSBWwu7tryEFXF7UoUMRmasSGphUMvVYfB8xCfXbk",
+     "without_flag": {
+      "price_usd": "0.0000000003636625744",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.0000000003636625744",
+      "last_trade_timestamp": "1797943097",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797943080,
+      3.6366257436470033e-10,
+      3.6366257436470033e-10,
+      3.6366257436470033e-10,
+      3.6366257436470033e-10,
+      0.11285852428591803
+     ],
+     "candle_asked_at_unix": 1797947880
+    },
+    {
+     "mint": "8aB6EpQovBwv7Zr1e7KWjf2xDiutjNVX6udgF8Xy98hb",
+     "symbol": "CREW",
+     "hours_since_graduation": 0.76,
+     "new_pool": "DyQ8BxemxscF22ycKa6F68Am3huk4Jo2f9PT16Bh7PhT",
+     "without_flag": {
+      "price_usd": "0.00003017858017",
+      "top_pool_dex": "raydium",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.00003017858017",
+      "last_trade_timestamp": "1797947837",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      3.192825188946928e-05,
+      3.2415482123692817e-05,
+      3.0178580167796415e-05,
+      3.0178580167796415e-05,
+      246.8601894403934
+     ],
+     "candle_asked_at_unix": 1797947880
+    },
+    {
+     "mint": "2VeEJMM7MWPq8uoErgYyTsjSDf8QecXjhxtm9GghwHtD",
+     "symbol": "BREED",
+     "hours_since_graduation": 0.24,
+     "new_pool": "8t5rCNuHRTcLeq3BWpn5bfNem1zB9VAUvMJCbPnbtSRV",
+     "without_flag": {
+      "price_usd": "0.1339395725",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.1339395725",
+      "last_trade_timestamp": "1797947326",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947280,
+      6.112831871565704e-05,
+      8.901944214970844e-05,
+      2.936960640933785e-06,
+      2.936960640933785e-06,
+      0.054411822726458746
+     ],
+     "candle_asked_at_unix": 1797947880
+    },
+    {
+     "mint": "2ATt9EeeeGeJPcTaZJCe2iPF9vq22Xodx1xJJjA4LrZT",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.44,
+     "new_pool": "4d6oFVjjNwBKgqYBiN4s7eCf5v8ya75TExgEBzorohRc",
+     "without_flag": {
+      "price_usd": "0.1201988354",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.1201988354",
+      "last_trade_timestamp": "1797947650",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947640,
+      0.00011684149444059658,
+      0.00011904853577933907,
+      7.264747574624533e-07,
+      1.4511205427318853e-06,
+      0.6563033804326445
+     ],
+     "candle_asked_at_unix": 1797947881
+    },
+    {
+     "mint": "AFPy55NBxJu3dbrAa4oihzrbrgnXeMuD2S5tvssLZ8Pn",
+     "symbol": "BREAD",
+     "hours_since_graduation": 0.13,
+     "new_pool": "4DvDQKZWmHLP1HXKuq5oCAYFde8mLCNwubPuHFLja1Zs",
+     "without_flag": {
+      "price_usd": "0.00005940189486",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.00005940189486",
+      "last_trade_timestamp": "1797947766",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947760,
+      5.669544529889981e-05,
+      6.607322892344682e-05,
+      2.39003051165011e-06,
+      2.39003051165011e-06,
+      0.02452953214901077
+     ],
+     "candle_asked_at_unix": 1797947881
+    },
+    {
+     "mint": "Eh5CSqyEjuCwZkXVHXecPoLSgZUFN4cpsHk9CozypWXB",
+     "symbol": "BREED",
+     "hours_since_graduation": 0.29,
+     "new_pool": "5uiTCoB3HHYu3q1EzZfFUvPofW2bJJG8LmHCby2ryKFB",
+     "without_flag": {
+      "price_usd": "0.0001062048429",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.0001062048429",
+      "last_trade_timestamp": "1797947852",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      0.00010616778465645841,
+      0.00011733070199364006,
+      0.00010616778465645841,
+      0.0001100690489477293,
+      0.021051990391019015
+     ],
+     "candle_asked_at_unix": 1797947881
+    },
+    {
+     "mint": "BoiESMTqu5Ph3CzTaHrmtNvjaNVkuDHmaWFZzSXEnDGF",
+     "symbol": "Gemini",
+     "hours_since_graduation": 0.41,
+     "new_pool": "Dmpncyrov4k8aZK44XU3MqV3LdWVBQKaaoUNJ6PRwCju",
+     "without_flag": {
+      "price_usd": "0.0000497524959",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.0000497524959",
+      "last_trade_timestamp": "1797947852",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      4.601907575039045e-05,
+      5.12360511401829e-05,
+      4.559721215728594e-05,
+      5.043492203309108e-05,
+      1513.1281305955135
+     ],
+     "candle_asked_at_unix": 1797947882
+    },
+    {
+     "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+     "symbol": "GRINCH",
+     "hours_since_graduation": 1.45,
+     "new_pool": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
+     "without_flag": {
+      "price_usd": "0.00005672415895",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.00005672415895",
+      "last_trade_timestamp": "1797947844",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      6.649054587529906e-05,
+      7.147319327494493e-05,
+      5.603902912591337e-05,
+      5.672415894708741e-05,
+      4659.894503765145
+     ],
+     "candle_asked_at_unix": 1797947882
+    },
+    {
+     "mint": "JBf3W4CAEHffhwkmyLoPKcTEQXrKqjaaRk7RvkDYD1iw",
+     "symbol": "1SHARE",
+     "hours_since_graduation": 0.13,
+     "new_pool": "74dppDSPeZLMsf3548GpzwCTQUJPUYpEa1NG39DMqaUE",
+     "without_flag": {
+      "price_usd": "0.00007950825036",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.00007950825036",
+      "last_trade_timestamp": "1797947852",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947760,
+      8.454398099002365e-05,
+      8.454398099002365e-05,
+      8.454398099002365e-05,
+      8.454398099002365e-05,
+      0.002087262299248598
+     ],
+     "candle_asked_at_unix": 1797947882
+    },
+    {
+     "mint": "9BEBeFpNg4jQafsygdrG8cL2kR3SRy1Vk5VzdBWPU8ww",
+     "symbol": "BUNK",
+     "hours_since_graduation": 0.13,
+     "new_pool": "G8Y64wCnrSESA7Zat1G9YVV27Bq3ChzxHV5o14s8ADNf",
+     "without_flag": {
+      "price_usd": "0.00006185755625",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947876
+     },
+     "with_flag": {
+      "price_usd": "0.000001903971319",
+      "last_trade_timestamp": "1797947678",
+      "asked_at_unix": 1797947877
+     },
+     "new_pool_latest_minute_candle": [
+      1797947640,
+      6.359832013786355e-05,
+      7.007567003633827e-05,
+      4.591784649680877e-08,
+      1.9039713185836953e-06,
+      0.03455737302981696
+     ],
+     "candle_asked_at_unix": 1797947883
+    },
+    {
+     "mint": "5AAM1x2xPTDWNhQMqk5WZyh9r5Fxu8DZumHwf9KVpSYg",
+     "symbol": "BREED",
+     "hours_since_graduation": 0.16,
+     "new_pool": "DdSg4mXePCsfM9Xrep1hGaCHkub6aKz472jBLtuuoRLV",
+     "without_flag": {
+      "price_usd": "0.00009051121036",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.00009051121036",
+      "last_trade_timestamp": "1797947853",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      8.569154637018013e-05,
+      8.569154637018013e-05,
+      8.569154637018013e-05,
+      8.569154637018013e-05,
+      0.0028721218458584003
+     ],
+     "candle_asked_at_unix": 1797947884
+    },
+    {
+     "mint": "5WqEsaFM7Hqn55pV1BjcsQZ6AwJUNszPt6QRqKraHL61",
+     "symbol": "BUNK",
+     "hours_since_graduation": 0.25,
+     "new_pool": "HN826Y2sjndYNxsFXc3keY8avKuiq3tfgeToeztZycog",
+     "without_flag": {
+      "price_usd": "0.000061572041",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.000061572041",
+      "last_trade_timestamp": "1797947218",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947220,
+      1.066707652214483e-05,
+      1.806594927784366e-05,
+      2.4275372268200136e-06,
+      1.806594927784366e-05,
+      0.019153367241919343
+     ],
+     "candle_asked_at_unix": 1797947884
+    },
+    {
+     "mint": "7m8bM527pF6aPu1NFaJWu4YWhqvxEVM7g3NnR4ckjc7g",
+     "symbol": "WNFT",
+     "hours_since_graduation": 0.86,
+     "new_pool": "Abi4w5kHDA9rk5Hi1vYRYx9VUfaTRBvsrAA6uxZU7djQ",
+     "without_flag": {
+      "price_usd": "0.0001718844764",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.0001718844764",
+      "last_trade_timestamp": "1797947866",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      0.00016486398414610186,
+      0.00016486398414610186,
+      0.00016486398414610186,
+      0.00016486398414610186,
+      0.001472826086079885
+     ],
+     "candle_asked_at_unix": 1797947884
+    },
+    {
+     "mint": "7sij8zrheCu5Ukqe5VcYwDPDMTP96wvqketSwc9vNJn9",
+     "symbol": "Grinch",
+     "hours_since_graduation": 0.35,
+     "new_pool": "53jUmggrmjttMQ2UdUQabqZUC3RDkw4MqDd8hKdgpFBU",
+     "without_flag": {
+      "price_usd": "0.0001013859405",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.0001024109489",
+      "last_trade_timestamp": "1797947854",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947760,
+      0.00011087099200252167,
+      0.00011087099200252167,
+      0.00011087099200252167,
+      0.00011087099200252167,
+      0.0029758059191926263
+     ],
+     "candle_asked_at_unix": 1797947884
+    },
+    {
+     "mint": "A7bmVp7N8bqbP3YM5yPw6iLbKMexKoXombwDbrheNi9H",
+     "symbol": "GEMINI",
+     "hours_since_graduation": 0.38,
+     "new_pool": "9vondr5jN3E46VkevhgNzWXC9dM56bfANLFREmdZngzE",
+     "without_flag": {
+      "price_usd": "0.00001254617716",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.00001254617716",
+      "last_trade_timestamp": "1797947172",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947160,
+      0.00011624099780719837,
+      0.00011624099780719837,
+      3.511142341272027e-06,
+      3.511142341272027e-06,
+      0.036736363101665385
+     ],
+     "candle_asked_at_unix": 1797947885
+    },
+    {
+     "mint": "eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump",
+     "symbol": "PURRLO",
+     "hours_since_graduation": 0.97,
+     "new_pool": "2PU9dbr349LzJTMT6m2xWfQLQRVJekG9H91MFPkfAjRg",
+     "without_flag": {
+      "price_usd": "0.00008611114877",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.00008611114877",
+      "last_trade_timestamp": "1797947865",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      8.636600836060787e-05,
+      9.41814828422041e-05,
+      8.017613025559576e-05,
+      8.739913161040821e-05,
+      2315.2348856939043
+     ],
+     "candle_asked_at_unix": 1797947885
+    },
+    {
+     "mint": "ocyiuhrT8bE4hRC9QZMwSmbRw7RnsGxtjTH5o968Dkk",
+     "symbol": "茶々丸",
+     "hours_since_graduation": 0.53,
+     "new_pool": "EmmxJFsvQXHX8WkzAMp1pGbV1C6ZXcKXdGLHYQo3myz5",
+     "without_flag": {
+      "price_usd": "0.000001951472183",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.000001951472183",
+      "last_trade_timestamp": "1797947449",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947400,
+      8.573438690078061e-05,
+      8.573438690078061e-05,
+      3.2851173056402267e-07,
+      7.052957294193987e-07,
+      0.686111212043501
+     ],
+     "candle_asked_at_unix": 1797947885
+    },
+    {
+     "mint": "Fi1ERTr1Da1bPRYVUAFFBjj4vENpqg3Xfuckuuv6ggcU",
+     "symbol": "ORVS",
+     "hours_since_graduation": 0.18,
+     "new_pool": "4A2s14cTE9czKQ5RucztJkQdZrDwagNFUVYbKNqdwune",
+     "without_flag": {
+      "price_usd": "0.00005702201105",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.00005702201105",
+      "last_trade_timestamp": "1797947228",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      7.106550230304165e-05,
+      7.338985461148626e-05,
+      6.506650402944491e-05,
+      6.506650402944491e-05,
+      692.0167044978249
+     ],
+     "candle_asked_at_unix": 1797947886
+    },
+    {
+     "mint": "2VbmGbhfXLQyALKXp8VMaoLeWffwZZGRXinw5zBj1Ca8",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.24,
+     "new_pool": "6gas8ArZV2VJ9Zv5dJbUQWXicc8pEGMZaQXBVCcYVQWU",
+     "without_flag": {
+      "price_usd": "0.00005196057851",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.00005196057851",
+      "last_trade_timestamp": "1797947856",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      7.916606504507568e-05,
+      9.857497957708395e-05,
+      5.1960578509106915e-05,
+      5.1960578509106915e-05,
+      1739.8963361609744
+     ],
+     "candle_asked_at_unix": 1797947886
+    },
+    {
+     "mint": "Hcz3SSTCXek78AhzMpfj6zwujbZw8qnf84giEojNz58T",
+     "symbol": "WNFT",
+     "hours_since_graduation": 0.19,
+     "new_pool": "9iDad8wPkL2FuJrSPyJDTMccXXLdVFnGgGGCEzdL4tfz",
+     "without_flag": {
+      "price_usd": "0.001595359448",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.001626255966",
+      "last_trade_timestamp": "1797947855",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947880,
+      0.0017276092388345532,
+      0.001739173191912036,
+      0.0015813701917526876,
+      0.001739173191912036,
+      400.5909672174398
+     ],
+     "candle_asked_at_unix": 1797947886
+    },
+    {
+     "mint": "7zsGXvpMC17ugDScAmffaLaC9j5cUMNNoteEfE126D1H",
+     "symbol": "BENNY",
+     "hours_since_graduation": 0.61,
+     "new_pool": "DnUJrTDV5yakD5gafbTYC9er8QE5iHenhvHqk8MgD7EE",
+     "without_flag": {
+      "price_usd": "0.000003257437163",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.000003257437163",
+      "last_trade_timestamp": "1797946757",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797946740,
+      7.763306927630983e-05,
+      0.00010322397611652523,
+      3.2574371632476404e-06,
+      3.2574371632476404e-06,
+      0.038090782049961885
+     ],
+     "candle_asked_at_unix": 1797947887
+    },
+    {
+     "mint": "m3wNqSbzWmGam9TuER5aXPWVzw71mw15cAMgPot4NcW",
+     "symbol": "BENNY",
+     "hours_since_graduation": 0.62,
+     "new_pool": "AMV2ybkR3GFCKdeJQqWQUmbXnMWrodrkixvzJVHDrsc2",
+     "without_flag": {
+      "price_usd": "0.000002781715798",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.000002781715798",
+      "last_trade_timestamp": "1797945983",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797945960,
+      8.514650682356492e-05,
+      8.514650682356492e-05,
+      2.781715797670692e-06,
+      2.781715797670692e-06,
+      0.07043401809123578
+     ],
+     "candle_asked_at_unix": 1797947887
+    },
+    {
+     "mint": "3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT",
+     "symbol": "WNFT",
+     "hours_since_graduation": 0.93,
+     "new_pool": "3RBpBMpJrEMcKPM7Z7ANZzoMdAaEbi67ky6Mf2KY9LZh",
+     "without_flag": {
+      "price_usd": "0.000003291794287",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797947883
+     },
+     "with_flag": {
+      "price_usd": "0.000003291794287",
+      "last_trade_timestamp": "1797947849",
+      "asked_at_unix": 1797947883
+     },
+     "new_pool_latest_minute_candle": [
+      1797947820,
+      3.3275810342111456e-06,
+      3.3275810342111456e-06,
+      3.2917942866658494e-06,
+      3.2917942866658494e-06,
+      13.705962632483311
+     ],
+     "candle_asked_at_unix": 1797947887
+    }
+   ]
+  },
+  "second_run_two_minutes_later": {
+   "finished_at_unix": 1797948027,
+   "tokens_looked_at": 1139,
+   "rows": [
+    {
+     "mint": "2eieBJj8HmKHKbXEXMAUct52BZeL31riwP5Vsdi6ZF34",
+     "symbol": "GRINCH",
+     "hours_since_graduation": 0.04,
+     "new_pool": "AH4dkCFfyeN7CbHScb7BSbryJqa6PbE9dHBf2NvfRkir",
+     "without_flag": {
+      "price_usd": "0.00007992150907",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.00007992150907",
+      "last_trade_timestamp": "1797947840",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      5.693627873229946e-05,
+      7.992150907287744e-05,
+      5.676871622474397e-05,
+      7.992150907287744e-05,
+      0.03164163960143871
+     ],
+     "candle_asked_at_unix": 1797948003
+    },
+    {
+     "mint": "GkrpZ7JA5pr6L6qvDkHJL481PHJVu373GhHzSuENHQmm",
+     "symbol": "GRINCH",
+     "hours_since_graduation": 0.04,
+     "new_pool": "5zWSMrU6QbgYDGArYYQJW3svFssmx4ZNnJuaoN8dKsjB",
+     "without_flag": {
+      "price_usd": "0.00006441177999",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.00006435622482",
+      "last_trade_timestamp": "1797947844",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      5.135746015960091e-05,
+      6.129286391932693e-05,
+      5.135746015960091e-05,
+      6.129286391932693e-05,
+      0.01737937555442214
+     ],
+     "candle_asked_at_unix": 1797948003
+    },
+    {
+     "mint": "EFomGYajaMnwFqfr8uapK5T1SveN1MmjizYfiuia8PLy",
+     "symbol": "Grinch",
+     "hours_since_graduation": 0.05,
+     "new_pool": "9La7gvvR3QLuVLnggECpXBwe26TQakPz4TJ1Wiw8DgyR",
+     "without_flag": {
+      "price_usd": "0.0001164770433",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.0001184054245",
+      "last_trade_timestamp": "1797947890",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      0.00011680771877833303,
+      0.00012679239851772511,
+      9.492283569456621e-05,
+      0.00011647704330812537,
+      0.4725179447416224
+     ],
+     "candle_asked_at_unix": 1797948003
+    },
+    {
+     "mint": "3rDFB8UEqFivpPY118yLzzmWdtuzTaxLrzaeP5h74eHG",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.05,
+     "new_pool": "7ymNtNB2Mfv7u1eUW3k6hYrmPjev8Kb3mE3kuK6VYhok",
+     "without_flag": {
+      "price_usd": "0.00009669927891",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.00009690407883",
+      "last_trade_timestamp": "1797947886",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      8.560188427093887e-05,
+      0.00010073324365456904,
+      8.560188427093887e-05,
+      9.962777520358287e-05,
+      0.37898922600245694
+     ],
+     "candle_asked_at_unix": 1797948004
+    },
+    {
+     "mint": "DLRfBFn5QB6ZAwYc3LMWWGc9MLr4HoNh4H2XAJTcapx",
+     "symbol": "ANVIL",
+     "hours_since_graduation": 0.02,
+     "new_pool": "HjXegkcxUWUKxXA3fTyQqBwTDmtRQGthKwJcuzA5EN3s",
+     "without_flag": {
+      "price_usd": "0.000006677876951",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.000006677876951",
+      "last_trade_timestamp": "1797947890",
+      "asked_at_unix": 1797948002
+     }
+    },
+    {
+     "mint": "Bp1VxLzn5ZdvNjkE5QxwrRRdC3nv59sX6NW1W1FApump",
+     "symbol": "ASTS",
+     "hours_since_graduation": 0.06,
+     "new_pool": "65wAetqUV1MbbUKbFxd5njVP7sCbA6ukr3ikZvsV8Wpb",
+     "without_flag": {
+      "price_usd": "0.00001264705728",
+      "top_pool_dex": "pump-fun",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.00002672257151",
+      "last_trade_timestamp": "1797947876",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      2.7331184044793528e-05,
+      2.8238549685321433e-05,
+      2.63110292222497e-05,
+      2.7157921187458248e-05,
+      673.1194844962474
+     ],
+     "candle_asked_at_unix": 1797948004
+    },
+    {
+     "mint": "GvjHqfVmgPoJuWWwqToMaY7Nsoi4BYY3gAtUpSyD63Rc",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.08,
+     "new_pool": "37KDssebfEyMQb4hjW7X6QcwyKBNRJKSKSdnLghrekS8",
+     "without_flag": {
+      "price_usd": "0.0000007246250978",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.0000001552146734",
+      "last_trade_timestamp": "1797947763",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947760,
+      3.8381244945843364e-05,
+      3.8381244945843364e-05,
+      1.933512535161767e-07,
+      7.246250977610534e-07,
+      0.6950829935810777
+     ],
+     "candle_asked_at_unix": 1797948005
+    },
+    {
+     "mint": "4GVLzrdEPegoPbfQLUmLgzh91sp9oEkF8Zr2etGdNohs",
+     "symbol": "kiti",
+     "hours_since_graduation": 0.09,
+     "new_pool": "874QvVgUvgeQRNccWMYEUthrvFMk5JaRXGdsAp5zreQ2",
+     "without_flag": {
+      "price_usd": "0.0001122462475",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.0001179743191",
+      "last_trade_timestamp": "1797947842",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      0.00010781727266586881,
+      0.0001265050446288055,
+      0.00010170901730019585,
+      0.00011234729841752016,
+      1531.7088631778163
+     ],
+     "candle_asked_at_unix": 1797948005
+    },
+    {
+     "mint": "26kwwWzAUjouanC8WDB3Njpiho9RLCPsVXQWJi6AUUdw",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.11,
+     "new_pool": "4ukbKjbaCoVbTyaU9hnRK1g6ZhQrjprZWkYPQYQoHiuz",
+     "without_flag": {
+      "price_usd": "0.00002343480857",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.000000001099864286",
+      "last_trade_timestamp": "1797947851",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947880,
+      1.4258484040090383e-09,
+      1.4258484040090383e-09,
+      1.0998642859159412e-09,
+      1.0998642859159412e-09,
+      0.12081330251964996
+     ],
+     "candle_asked_at_unix": 1797948006
+    },
+    {
+     "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+     "symbol": "Grinch",
+     "hours_since_graduation": 1.9,
+     "new_pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+     "without_flag": {
+      "price_usd": "0.0007217932955",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.0007313421246",
+      "last_trade_timestamp": "1797947950",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      0.0007041862849575836,
+      0.0007978257835009828,
+      0.0006748138864807194,
+      0.0007279509502187099,
+      44520.20614064208
+     ],
+     "candle_asked_at_unix": 1797948006
+    },
+    {
+     "mint": "8ShoCSrBkevezVyJoSNHgX4N2t7BEhpz6uGRT4zJpump",
+     "symbol": "ZOGE",
+     "hours_since_graduation": 2.57,
+     "new_pool": "GwcS4fVLnh9DE7vc4eGQ53o4fDFHpPRnHng1RpcZw6rj",
+     "without_flag": {
+      "price_usd": "0.000001107797819",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.000001107797819",
+      "last_trade_timestamp": "1797947841",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      5.075960466004634e-05,
+      5.1803056766584304e-05,
+      1.1074304235535976e-06,
+      1.1074304235535976e-06,
+      4682.641759639258
+     ],
+     "candle_asked_at_unix": 1797948006
+    },
+    {
+     "mint": "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump",
+     "symbol": "BUNK",
+     "hours_since_graduation": 2.78,
+     "new_pool": "EcNWGsZUd8tEqQJDiE9TZJTsUjpRAdSkMPQakwLek2c2",
+     "without_flag": {
+      "price_usd": "0.00006366582453",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.00006366582453",
+      "last_trade_timestamp": "1797947843",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      6.623166255000138e-05,
+      6.830634515235385e-05,
+      6.275987008160083e-05,
+      6.440188601920852e-05,
+      1080.1732293939256
+     ],
+     "candle_asked_at_unix": 1797948007
+    },
+    {
+     "mint": "FqtTWBiW412BtgVFTshNmXNK49teb1LUzTg7CN2W1HtW",
+     "symbol": "SANTAMUS",
+     "hours_since_graduation": 2.02,
+     "new_pool": "A5AFXrEqVHpSVGg3XhZZP9XyXdpuALj1Bn2H1xHg1rPS",
+     "without_flag": {
+      "price_usd": "0.000001104360744",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.000001104360744",
+      "last_trade_timestamp": "1797945148",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797945120,
+      1.1187008006404644e-06,
+      1.1187008006404644e-06,
+      1.1043607444020697e-06,
+      1.1043607444020697e-06,
+      1.1229608225115952
+     ],
+     "candle_asked_at_unix": 1797948008
+    },
+    {
+     "mint": "Ah8eFgbMjxC9vn6pKr5oDDuKpWRAbXiyDdwk2chr2g4Q",
+     "symbol": "BUNK",
+     "hours_since_graduation": 2.38,
+     "new_pool": "9LtXp7QiMsxkUMVxVncDUoY5iJ8uspGDau62N9AwnB41",
+     "without_flag": {
+      "price_usd": "0.00003108689189",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.00003108689189",
+      "last_trade_timestamp": "1797943131",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797943080,
+      0.0003351429398113082,
+      0.0003433727059274248,
+      1.3244856559090157e-05,
+      3.1086891894340724e-05,
+      0.09057201893485643
+     ],
+     "candle_asked_at_unix": 1797948009
+    },
+    {
+     "mint": "DmnYN3BFToGKcejsrqEJ7m7kG6b7LTkJmx3xoq2HFsnL",
+     "symbol": "Grinch",
+     "hours_since_graduation": 1.08,
+     "new_pool": "GiMd5jo4XUzvE7g58nTgodvTDXt1LBpH4PCYwQjifsjb",
+     "without_flag": {
+      "price_usd": "0.08586167011",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.08586167011",
+      "last_trade_timestamp": "1797947357",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947340,
+      4.6402123692022886e-05,
+      4.6402123692022886e-05,
+      7.870404471832877e-07,
+      1.646828430590749e-06,
+      0.040981034647384326
+     ],
+     "candle_asked_at_unix": 1797948009
+    },
+    {
+     "mint": "7CCfdDYQVxwWUYDbgRF3W9i5SnXsAZoyGJLm5wZpcjXV",
+     "symbol": "BAOQI",
+     "hours_since_graduation": 1.78,
+     "new_pool": "YkJBMPiMKcw9n9XtCP2uR8ZRCGL8LnR41LaZHt8s1Fn",
+     "without_flag": {
+      "price_usd": "0.0003832389417",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.0003832389417",
+      "last_trade_timestamp": "1797944247",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797944220,
+      0.0004009566202001699,
+      0.0004009566202001699,
+      3.914936347900179e-06,
+      5.024001853600668e-06,
+      0.6089974961826599
+     ],
+     "candle_asked_at_unix": 1797948010
+    },
+    {
+     "mint": "2dAm5GJLUkN18Rh9u5B7unqwLk8nDHXcGt8QMXdGifzX",
+     "symbol": "SSI",
+     "hours_since_graduation": 1.98,
+     "new_pool": "GhNwfXDJj8VLoJ1aS2btEEbXiDok556J3paNYsyhqWN3",
+     "without_flag": {
+      "price_usd": "0.000002799705388",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.000002799705388",
+      "last_trade_timestamp": "1797943264",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797943260,
+      0.00020206650132471263,
+      0.00020206650132471263,
+      2.166247711599314e-06,
+      2.166247711599314e-06,
+      0.40007847628200127
+     ],
+     "candle_asked_at_unix": 1797948010
+    },
+    {
+     "mint": "9ok1xdrCVe5X1XvC2Q4QNGtM5MGZy5srE4CrGU7uu9gu",
+     "symbol": "Grinch",
+     "hours_since_graduation": 1.35,
+     "new_pool": "jvc4g9aNBmVSu9qhJqtgvAezkhw27yW8Bfbai8xbi8v",
+     "without_flag": {
+      "price_usd": "0.00000000294372959",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.00000000294372959",
+      "last_trade_timestamp": "1797945777",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797945720,
+      2.740134081182767e-06,
+      2.740134081182767e-06,
+      2.740134081182767e-06,
+      2.740134081182767e-06,
+      0.0012046278175024503
+     ],
+     "candle_asked_at_unix": 1797948011
+    },
+    {
+     "mint": "Djrx17RTABmh37r8jMKFHFBtj7kWQbUmkS2uPwh6uEih",
+     "symbol": "SHAREHOLDE",
+     "hours_since_graduation": 1.23,
+     "new_pool": "XLtwEfQA38dhrjqtKam3yCBqEsbSLVcJMv8kdMHCYV9",
+     "without_flag": {
+      "price_usd": "0.000007008267417",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.000007008267417",
+      "last_trade_timestamp": "1797945953",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797945900,
+      0.00041831794385238316,
+      0.0004224528167262986,
+      5.687887035214955e-06,
+      5.687887035214955e-06,
+      0.361871326727467
+     ],
+     "candle_asked_at_unix": 1797948011
+    },
+    {
+     "mint": "3th4xo3AU1CDV89ivTDAMtw171M7YfHrn8eAycYkb2VC",
+     "symbol": "WNFT",
+     "hours_since_graduation": 0.9,
+     "new_pool": "9GQWQAA8mrfDFcJ5axGLfgJeA7M7cmu1B8Lm6RJ5Pob5",
+     "without_flag": {
+      "price_usd": "0.000001398509952",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948002
+     },
+     "with_flag": {
+      "price_usd": "0.000001398509952",
+      "last_trade_timestamp": "1797947714",
+      "asked_at_unix": 1797948002
+     },
+     "new_pool_latest_minute_candle": [
+      1797947700,
+      0.00019363040463068315,
+      0.0002106213241841661,
+      9.72372676479802e-07,
+      1.3754666933552e-06,
+      0.9699590194082897
+     ],
+     "candle_asked_at_unix": 1797948012
+    },
+    {
+     "mint": "6uRffVjQ9kE74jQJXQ9QDie6PpwkafezwDRpdtLksWdP",
+     "symbol": "BUNK",
+     "hours_since_graduation": 2.01,
+     "new_pool": "BV4BBHUkDNC9Z7dYCVqXMQBKv6ksKHfvfZEZLJYz7or5",
+     "without_flag": {
+      "price_usd": "0.000003585719733",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.000003585719733",
+      "last_trade_timestamp": "1797943760",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797943740,
+      1.8370029224132275e-05,
+      1.8370029224132275e-05,
+      3.5857197332723466e-06,
+      5.577967690938406e-06,
+      0.052232963563864504
+     ],
+     "candle_asked_at_unix": 1797948013
+    },
+    {
+     "mint": "FDfHZ43V2wsV2KKuxKw699zW7aqZsjGqXMJfuf6AupyT",
+     "symbol": "BUNK",
+     "hours_since_graduation": 0.76,
+     "new_pool": "EnFDWk8kLaSzwsWuG3z9UqiVJjjMxtEHz9FK73xL7E51",
+     "without_flag": {
+      "price_usd": "0.000210004691",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.0002112882667",
+      "last_trade_timestamp": "1797947868",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797948000,
+      0.0002097138882525149,
+      0.0002097138882525149,
+      0.0002097138882525149,
+      0.0002097138882525149,
+      0.00418750190932086
+     ],
+     "candle_asked_at_unix": 1797948013
+    },
+    {
+     "mint": "H31Ac9R9MHeakibvkeLd3y5wcCmQyj9m1VGB5MAcSpnb",
+     "symbol": "BUNK",
+     "hours_since_graduation": 1.23,
+     "new_pool": "E9WAWfbFDa7n5KHxkxE2qUr2KoY9Gdox2C7wpm1j8kC3",
+     "without_flag": {
+      "price_usd": "0.00001857664573",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.00001857664573",
+      "last_trade_timestamp": "1797945033",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797945000,
+      0.00016714858783274333,
+      0.00016714858783274333,
+      6.856038074025357e-12,
+      1.6888074314347227e-06,
+      0.03192916147997662
+     ],
+     "candle_asked_at_unix": 1797948014
+    },
+    {
+     "mint": "48prDg78wqkusP5zHmFCSnf5oHzQsKs8fzNWSq9mEsy3",
+     "symbol": "FOODCOIN",
+     "hours_since_graduation": 1.45,
+     "new_pool": "5F6QRTXNivkyx9oJ2DRYccaf5PVBpykBMnuGVG3Fynwh",
+     "without_flag": {
+      "price_usd": "0.00001407302358",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.00001407302358",
+      "last_trade_timestamp": "1797944943",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797944940,
+      0.00014700825012774877,
+      0.00015882206658823778,
+      4.43113197019833e-06,
+      4.43113197019833e-06,
+      0.02754290380006233
+     ],
+     "candle_asked_at_unix": 1797948015
+    },
+    {
+     "mint": "2Kka5L9GYHBRHJsKWzA5njvGeyEyJZ4zPsSWLWtia3Zw",
+     "symbol": "BUNK",
+     "hours_since_graduation": 2.73,
+     "new_pool": "4PuTyUxNRdD3PTQ81gWinKMGjj6r9hzogVeERL6MQzun",
+     "without_flag": {
+      "price_usd": "0.000005682474878",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.000005682474878",
+      "last_trade_timestamp": "1797940107",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797940080,
+      9.558229542281075e-05,
+      9.613193207026196e-05,
+      1.0382938785092314e-06,
+      4.686474875522581e-06,
+      0.07498604972360913
+     ],
+     "candle_asked_at_unix": 1797948015
+    },
+    {
+     "mint": "FumqzrdYVyj7Y76WrmfE6oaHBxMgXrHwEXtvpxi8pump",
+     "symbol": "솔라나",
+     "hours_since_graduation": 2.91,
+     "new_pool": "4fzPTmCPHq9TTy4TnjFGLmmWQxQAUZgYYuLqW7Wyb4mQ",
+     "without_flag": {
+      "price_usd": "0.00000000036771312",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.00000000036771312",
+      "last_trade_timestamp": "1797941365",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797941340,
+      3.677131200031863e-10,
+      3.677131200031863e-10,
+      3.677131200031863e-10,
+      3.677131200031863e-10,
+      0.1141548130710856
+     ],
+     "candle_asked_at_unix": 1797948016
+    },
+    {
+     "mint": "7n5hqy6mWTB5VM14c9WRsR8C54y8jtBcQtRCfy6Upump",
+     "symbol": "Grinch",
+     "hours_since_graduation": 1.07,
+     "new_pool": "BEGNoB373iH8XApAntEauqxxTu87vHwPDn4gj3smx7Jw",
+     "without_flag": {
+      "price_usd": "0.0000000003662981776",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.0000000003662981776",
+      "last_trade_timestamp": "1797947677",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797947640,
+      3.662981775798402e-10,
+      3.662981775798402e-10,
+      3.662981775798402e-10,
+      3.662981775798402e-10,
+      0.11371328213283692
+     ],
+     "candle_asked_at_unix": 1797948016
+    },
+    {
+     "mint": "2rgJ3pxSv4XTSq4oE3Z3PNvREJ5UXndadPWvVeZ6pump",
+     "symbol": "Pilly",
+     "hours_since_graduation": 0.53,
+     "new_pool": "DvQz5C2vk8Ss5ubk18Z7WD442VofyiXHrjHppxaQ9CDE",
+     "without_flag": {
+      "price_usd": "0.000000002488318126",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.000000002488318126",
+      "last_trade_timestamp": "1797947852",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      2.488318125643848e-09,
+      2.488318125643848e-09,
+      2.488318125643848e-09,
+      2.488318125643848e-09,
+      0.06305434970234687
+     ],
+     "candle_asked_at_unix": 1797948017
+    },
+    {
+     "mint": "DCK7ZFkA3WNi7PkSGegV1yL34YsckcN966uaJuUTpump",
+     "symbol": "BUNK",
+     "hours_since_graduation": 1.6,
+     "new_pool": "TMADa5wMMzu8bjKxj9sQSz3ZgxxrB7rJQXXCUBbS2gf",
+     "without_flag": {
+      "price_usd": "0.0000000003646058816",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.0000000003646058816",
+      "last_trade_timestamp": "1797945747",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797945720,
+      3.646058815901944e-10,
+      3.646058815901944e-10,
+      3.646058815901944e-10,
+      3.646058815901944e-10,
+      0.11323191448644228
+     ],
+     "candle_asked_at_unix": 1797948017
+    },
+    {
+     "mint": "5YTTGkGbJiPFRHbAcRrKceD3YAS88mRRu2k9WdBqpump",
+     "symbol": "BUNK",
+     "hours_since_graduation": 1.98,
+     "new_pool": "FsFqFsJjv66nxjK7V8JXi2uYkdqTWWxheQ3BJet46V84",
+     "without_flag": {
+      "price_usd": "0.0000000003618194512",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.0000000003618194512",
+      "last_trade_timestamp": "1797945631",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797945600,
+      3.6181945120435716e-10,
+      3.6181945120435716e-10,
+      3.6181945120435716e-10,
+      3.6181945120435716e-10,
+      0.11224747437682543
+     ],
+     "candle_asked_at_unix": 1797948018
+    },
+    {
+     "mint": "CJurEJzPnEVpys1MzK82uJArcWwp8weSm3jQW25hpump",
+     "symbol": "BUNK",
+     "hours_since_graduation": 2.37,
+     "new_pool": "HyjNSBWwu7tryEFXF7UoUMRmasSGphUMvVYfB8xCfXbk",
+     "without_flag": {
+      "price_usd": "0.0000000003636625744",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.0000000003636625744",
+      "last_trade_timestamp": "1797943097",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797943080,
+      3.6366257436470033e-10,
+      3.6366257436470033e-10,
+      3.6366257436470033e-10,
+      3.6366257436470033e-10,
+      0.11285852428591803
+     ],
+     "candle_asked_at_unix": 1797948019
+    },
+    {
+     "mint": "8aB6EpQovBwv7Zr1e7KWjf2xDiutjNVX6udgF8Xy98hb",
+     "symbol": "CREW",
+     "hours_since_graduation": 0.79,
+     "new_pool": "DyQ8BxemxscF22ycKa6F68Am3huk4Jo2f9PT16Bh7PhT",
+     "without_flag": {
+      "price_usd": "0.00002825494247",
+      "top_pool_dex": "raydium",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.00002825494247",
+      "last_trade_timestamp": "1797947837",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797948000,
+      2.761851310263583e-05,
+      2.825494246957432e-05,
+      2.761851310263583e-05,
+      2.825494246957432e-05,
+      24.921401636451822
+     ],
+     "candle_asked_at_unix": 1797948019
+    },
+    {
+     "mint": "Eh5CSqyEjuCwZkXVHXecPoLSgZUFN4cpsHk9CozypWXB",
+     "symbol": "BREED",
+     "hours_since_graduation": 0.33,
+     "new_pool": "5uiTCoB3HHYu3q1EzZfFUvPofW2bJJG8LmHCby2ryKFB",
+     "without_flag": {
+      "price_usd": "0.0001031191662",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.0001031191662",
+      "last_trade_timestamp": "1797947852",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      7.644532393844277e-05,
+      0.00010279112437577277,
+      7.644532393844277e-05,
+      0.00010279112437577277,
+      0.02837864017311696
+     ],
+     "candle_asked_at_unix": 1797948020
+    },
+    {
+     "mint": "Erp2KNvYiYvpN2XXK9Xxyzi2f89RMkGEUHYSBjPAC7P4",
+     "symbol": "BREED",
+     "hours_since_graduation": 0.14,
+     "new_pool": "52NagwMYV2eduVw4vbiaSox3cyGG9v1MUnBtZTpfBHp4",
+     "without_flag": {
+      "price_usd": "0.0000000001430980716",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.00008792460938",
+      "last_trade_timestamp": "1797947856",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      8.398908747350375e-05,
+      8.398908747350375e-05,
+      8.29224742503265e-05,
+      8.29224742503265e-05,
+      0.014384586321544587
+     ],
+     "candle_asked_at_unix": 1797948020
+    },
+    {
+     "mint": "2VeEJMM7MWPq8uoErgYyTsjSDf8QecXjhxtm9GghwHtD",
+     "symbol": "BREED",
+     "hours_since_graduation": 0.28,
+     "new_pool": "8t5rCNuHRTcLeq3BWpn5bfNem1zB9VAUvMJCbPnbtSRV",
+     "without_flag": {
+      "price_usd": "0.1339395725",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.1339395725",
+      "last_trade_timestamp": "1797947326",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797947280,
+      6.112831871565704e-05,
+      8.901944214970844e-05,
+      2.936960640933785e-06,
+      2.936960640933785e-06,
+      0.054411822726458746
+     ],
+     "candle_asked_at_unix": 1797948021
+    },
+    {
+     "mint": "AFPy55NBxJu3dbrAa4oihzrbrgnXeMuD2S5tvssLZ8Pn",
+     "symbol": "BREAD",
+     "hours_since_graduation": 0.17,
+     "new_pool": "4DvDQKZWmHLP1HXKuq5oCAYFde8mLCNwubPuHFLja1Zs",
+     "without_flag": {
+      "price_usd": "0.00005940189486",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.00005940189486",
+      "last_trade_timestamp": "1797947766",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797947760,
+      5.669544529889981e-05,
+      6.607322892344682e-05,
+      2.39003051165011e-06,
+      2.39003051165011e-06,
+      0.02452953214901077
+     ],
+     "candle_asked_at_unix": 1797948021
+    },
+    {
+     "mint": "2ATt9EeeeGeJPcTaZJCe2iPF9vq22Xodx1xJJjA4LrZT",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.48,
+     "new_pool": "4d6oFVjjNwBKgqYBiN4s7eCf5v8ya75TExgEBzorohRc",
+     "without_flag": {
+      "price_usd": "0.1201988354",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.1201988354",
+      "last_trade_timestamp": "1797947650",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797947640,
+      0.00011684149444059658,
+      0.00011904853577933907,
+      7.264747574624533e-07,
+      1.4511205427318853e-06,
+      0.6563033804326445
+     ],
+     "candle_asked_at_unix": 1797948021
+    },
+    {
+     "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+     "symbol": "GRINCH",
+     "hours_since_graduation": 1.49,
+     "new_pool": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
+     "without_flag": {
+      "price_usd": "0.00006014145375",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.00006014145375",
+      "last_trade_timestamp": "1797947844",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797948000,
+      5.913984856555208e-05,
+      6.074943367118952e-05,
+      5.6381160319008816e-05,
+      6.04257283275259e-05,
+      1168.4346996467243
+     ],
+     "candle_asked_at_unix": 1797948022
+    },
+    {
+     "mint": "JBf3W4CAEHffhwkmyLoPKcTEQXrKqjaaRk7RvkDYD1iw",
+     "symbol": "1SHARE",
+     "hours_since_graduation": 0.17,
+     "new_pool": "74dppDSPeZLMsf3548GpzwCTQUJPUYpEa1NG39DMqaUE",
+     "without_flag": {
+      "price_usd": "0.00008153262018",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.00007813916442",
+      "last_trade_timestamp": "1797947852",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      0.00010105080581820827,
+      0.00010105080581820827,
+      8.393435492047703e-05,
+      8.393435492047703e-05,
+      0.005872247448533999
+     ],
+     "candle_asked_at_unix": 1797948022
+    },
+    {
+     "mint": "5AAM1x2xPTDWNhQMqk5WZyh9r5Fxu8DZumHwf9KVpSYg",
+     "symbol": "BREED",
+     "hours_since_graduation": 0.2,
+     "new_pool": "DdSg4mXePCsfM9Xrep1hGaCHkub6aKz472jBLtuuoRLV",
+     "without_flag": {
+      "price_usd": "0.00008695477352",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948012
+     },
+     "with_flag": {
+      "price_usd": "0.00008695477352",
+      "last_trade_timestamp": "1797947853",
+      "asked_at_unix": 1797948012
+     },
+     "new_pool_latest_minute_candle": [
+      1797947880,
+      8.883056790772474e-05,
+      8.883056790772474e-05,
+      2.1131119304860843e-06,
+      8.028718052262538e-06,
+      0.02421486317779232
+     ],
+     "candle_asked_at_unix": 1797948022
+    },
+    {
+     "mint": "7m8bM527pF6aPu1NFaJWu4YWhqvxEVM7g3NnR4ckjc7g",
+     "symbol": "WNFT",
+     "hours_since_graduation": 0.9,
+     "new_pool": "Abi4w5kHDA9rk5Hi1vYRYx9VUfaTRBvsrAA6uxZU7djQ",
+     "without_flag": {
+      "price_usd": "0.0001660015613",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.0001660015613",
+      "last_trade_timestamp": "1797947866",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797947880,
+      0.00017113109363098506,
+      0.00017174497208289572,
+      0.00017113109363098506,
+      0.00017174497208289572,
+      0.0020218078455846063
+     ],
+     "candle_asked_at_unix": 1797948023
+    },
+    {
+     "mint": "eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump",
+     "symbol": "PURRLO",
+     "hours_since_graduation": 1.01,
+     "new_pool": "2PU9dbr349LzJTMT6m2xWfQLQRVJekG9H91MFPkfAjRg",
+     "without_flag": {
+      "price_usd": "0.00008529697855",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.00008529697855",
+      "last_trade_timestamp": "1797947865",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797948000,
+      8.41500919201546e-05,
+      8.654026360937505e-05,
+      8.3321200131331e-05,
+      8.654026360937505e-05,
+      181.06797239003095
+     ],
+     "candle_asked_at_unix": 1797948024
+    },
+    {
+     "mint": "7sij8zrheCu5Ukqe5VcYwDPDMTP96wvqketSwc9vNJn9",
+     "symbol": "Grinch",
+     "hours_since_graduation": 0.39,
+     "new_pool": "53jUmggrmjttMQ2UdUQabqZUC3RDkw4MqDd8hKdgpFBU",
+     "without_flag": {
+      "price_usd": "0.0001112931781",
+      "top_pool_dex": "pumpswap",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.0001116364173",
+      "last_trade_timestamp": "1797947854",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      0.00010706571277267449,
+      0.00010706571277267449,
+      0.00010706571277267449,
+      0.00010706571277267449,
+      0.0009615567381485384
+     ],
+     "candle_asked_at_unix": 1797948024
+    },
+    {
+     "mint": "9BEBeFpNg4jQafsygdrG8cL2kR3SRy1Vk5VzdBWPU8ww",
+     "symbol": "BUNK",
+     "hours_since_graduation": 0.17,
+     "new_pool": "G8Y64wCnrSESA7Zat1G9YVV27Bq3ChzxHV5o14s8ADNf",
+     "without_flag": {
+      "price_usd": "0.000001903971319",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.000001903971319",
+      "last_trade_timestamp": "1797947678",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797947640,
+      6.359832013786355e-05,
+      7.007567003633827e-05,
+      4.591784649680877e-08,
+      1.9039713185836953e-06,
+      0.03455737302981696
+     ],
+     "candle_asked_at_unix": 1797948024
+    },
+    {
+     "mint": "Fi1ERTr1Da1bPRYVUAFFBjj4vENpqg3Xfuckuuv6ggcU",
+     "symbol": "ORVS",
+     "hours_since_graduation": 0.21,
+     "new_pool": "4A2s14cTE9czKQ5RucztJkQdZrDwagNFUVYbKNqdwune",
+     "without_flag": {
+      "price_usd": "0.00005702201105",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.00005702201105",
+      "last_trade_timestamp": "1797947228",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797948000,
+      6.978260567846152e-05,
+      7.266234136324476e-05,
+      6.751768516385538e-05,
+      6.868110337763345e-05,
+      215.0343372765803
+     ],
+     "candle_asked_at_unix": 1797948025
+    },
+    {
+     "mint": "2VbmGbhfXLQyALKXp8VMaoLeWffwZZGRXinw5zBj1Ca8",
+     "symbol": "SOLC",
+     "hours_since_graduation": 0.28,
+     "new_pool": "6gas8ArZV2VJ9Zv5dJbUQWXicc8pEGMZaQXBVCcYVQWU",
+     "without_flag": {
+      "price_usd": "0.00005222297422",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.00005222297422",
+      "last_trade_timestamp": "1797947856",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797948000,
+      6.284708304908874e-05,
+      6.284708304908874e-05,
+      5.1020372018572506e-05,
+      5.3207639866682325e-05,
+      166.64907341939607
+     ],
+     "candle_asked_at_unix": 1797948025
+    },
+    {
+     "mint": "Hcz3SSTCXek78AhzMpfj6zwujbZw8qnf84giEojNz58T",
+     "symbol": "WNFT",
+     "hours_since_graduation": 0.22,
+     "new_pool": "9iDad8wPkL2FuJrSPyJDTMccXXLdVFnGgGGCEzdL4tfz",
+     "without_flag": {
+      "price_usd": "0.001823212194",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.001823212194",
+      "last_trade_timestamp": "1797947855",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797948000,
+      0.0016739231590580219,
+      0.0018243246278186796,
+      0.0014720079727742292,
+      0.0018232121938762812,
+      1332.6626719631552
+     ],
+     "candle_asked_at_unix": 1797948026
+    },
+    {
+     "mint": "ocyiuhrT8bE4hRC9QZMwSmbRw7RnsGxtjTH5o968Dkk",
+     "symbol": "茶々丸",
+     "hours_since_graduation": 0.56,
+     "new_pool": "EmmxJFsvQXHX8WkzAMp1pGbV1C6ZXcKXdGLHYQo3myz5",
+     "without_flag": {
+      "price_usd": "0.000001951472183",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.000001951472183",
+      "last_trade_timestamp": "1797947449",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797947400,
+      8.573438690078061e-05,
+      8.573438690078061e-05,
+      3.2851173056402267e-07,
+      7.052957294193987e-07,
+      0.686111212043501
+     ],
+     "candle_asked_at_unix": 1797948026
+    },
+    {
+     "mint": "AE3uBtYx5Kuhmocz3BbCtrPU1hghQj7sAor3ovfZAsF9",
+     "symbol": "GENESIS",
+     "hours_since_graduation": 0.0,
+     "new_pool": "7ijS2xHaLT1f542vDQ5qH5Y2TqhcVoPdZM8hiRBcduCD",
+     "without_flag": {
+      "price_usd": "0.00002321498479",
+      "top_pool_dex": "meteora-dbc",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.000000002385597871",
+      "last_trade_timestamp": "1797947991",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797947940,
+      7.480392152263093e-10,
+      8.007957352925369e-08,
+      7.480392152263093e-10,
+      2.3855978705560125e-09,
+      72.53016502530592
+     ],
+     "candle_asked_at_unix": 1797948026
+    },
+    {
+     "mint": "7zsGXvpMC17ugDScAmffaLaC9j5cUMNNoteEfE126D1H",
+     "symbol": "BENNY",
+     "hours_since_graduation": 0.64,
+     "new_pool": "DnUJrTDV5yakD5gafbTYC9er8QE5iHenhvHqk8MgD7EE",
+     "without_flag": {
+      "price_usd": "0.000003257437163",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.000003257437163",
+      "last_trade_timestamp": "1797946757",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797946740,
+      7.763306927630983e-05,
+      0.00010322397611652523,
+      3.2574371632476404e-06,
+      3.2574371632476404e-06,
+      0.038090782049961885
+     ],
+     "candle_asked_at_unix": 1797948027
+    },
+    {
+     "mint": "m3wNqSbzWmGam9TuER5aXPWVzw71mw15cAMgPot4NcW",
+     "symbol": "BENNY",
+     "hours_since_graduation": 0.66,
+     "new_pool": "AMV2ybkR3GFCKdeJQqWQUmbXnMWrodrkixvzJVHDrsc2",
+     "without_flag": {
+      "price_usd": "0.000002781715798",
+      "top_pool_dex": "meteora-damm-v2",
+      "asked_at_unix": 1797948023
+     },
+     "with_flag": {
+      "price_usd": "0.000002781715798",
+      "last_trade_timestamp": "1797945983",
+      "asked_at_unix": 1797948023
+     },
+     "new_pool_latest_minute_candle": [
+      1797945960,
+      8.514650682356492e-05,
+      8.514650682356492e-05,
+      2.781715797670692e-06,
+      2.781715797670692e-06,
+      0.07043401809123578
+     ],
+     "candle_asked_at_unix": 1797948027
+    }
+   ]
+  }
+ },
+ "silent_tokens_with_two_prices": [
+  {
+   "token": "FIGHT",
+   "mint": "JDiBLtZMcD3E1gDe77ExAmdBAyWZS215gKcRY5Cypump",
+   "plain": "0.00000145363705",
+   "flag": "0.000001119138559",
+   "flag_last_trade_age_min": 14394,
+   "pools": [
+    {
+     "pool": "ADsZWKmXLyDr311J1GfcVy3dviGkR3DKniDspS41EShy",
+     "dex": "pumpswap",
+     "is_dest": true,
+     "last_candle": 1797084120,
+     "age_min": 14394,
+     "price": 1.11913855949075e-06
+    },
+    {
+     "pool": "5p45QXBkNZczKkAP9XAoGvCSpzUZBERqsUWTcQuKS6VA",
+     "dex": "meteora-damm-v2",
+     "is_dest": false,
+     "last_candle": 1796913300,
+     "age_min": 17241,
+     "price": 1.4536370498492407e-06
+    }
+   ],
+   "at": 1797947787
+  },
+  {
+   "token": "NEURABRAIN",
+   "mint": "HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump",
+   "plain": "0.000006614912295",
+   "flag": "0.000001967106275",
+   "flag_last_trade_age_min": 12233,
+   "pools": [
+    {
+     "pool": "HgFk2Qs3shU1bMVMwMyPRQ53SCXb7vGmg3JaHDYAany3",
+     "dex": "pump-fun",
+     "is_dest": false,
+     "last_candle": 1797213720,
+     "age_min": 12234,
+     "price": 1.967106275159528e-06
+    },
+    {
+     "pool": "5JZTUHx1L57Mf72NfZA7y5peycjDZ8AVCrAxn17PQEvJ",
+     "dex": "meteora-damm-v2",
+     "is_dest": false,
+     "last_candle": 1796907540,
+     "age_min": 17337,
+     "price": 6.614912294884483e-06
+    }
+   ],
+   "at": 1797947788
+  },
+  {
+   "token": "NOAF",
+   "mint": "WEwBpi7fLoByGDdkocz4G64pGBeX4PfNiBqz2Zwpump",
+   "plain": "0.000001072621707",
+   "flag": "0.000006494495226",
+   "flag_last_trade_age_min": 18905,
+   "pools": [
+    {
+     "pool": "DAS1oDiBTKn7GSYTCKLzjB3xF4LPyZLb4MRNjQEsiHCd",
+     "dex": "pumpswap",
+     "is_dest": true,
+     "last_candle": 1797439860,
+     "age_min": 8465,
+     "price": 1.0726217073374748e-06
+    },
+    {
+     "pool": "DX8nwGZokNqXub2eaeWAgX6rNYbiaWV8JFgfuBj5yRV7",
+     "dex": "pump-fun",
+     "is_dest": false,
+     "last_candle": 1796813400,
+     "age_min": 18906,
+     "price": 6.494495225738433e-06
+    }
+   ],
+   "at": 1797947788
+  }
+ ]
+}
